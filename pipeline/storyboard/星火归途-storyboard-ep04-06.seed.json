@@ -1,0 +1,1040 @@
+{
+  "source": "星火归途",
+  "episodes": [
+    {
+      "ep": 4,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S09",
+          "lighting": "深夜运算",
+          "characters": [
+            "C07"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "深夜的超算机房，周烈推开门走进冷通道，手里捏着一张打印出来的名单。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把名单按在终端旁的桌面上，沈星河的名字上有一道红笔划痕。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他拉开椅子坐下，把名单挪到键盘边上，调出那组数据记录。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C07",
+              "text": "从头核。"
+            },
+            {
+              "n": 5,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他一个一个敲下第一组参数，敲得很慢。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C07",
+              "text": "第一组，跑。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "曲线跑到一半停住，他伸手把打印纸翻到下一页。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C07",
+              "text": "这个数不对。"
+            },
+            {
+              "n": 9,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把上一组结果调出来，两组并排压在屏幕上。"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C07",
+              "text": "不是设备老化。"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他摘下眼镜，用袖口擦了擦，又戴回去。"
+            },
+            {
+              "n": 12,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他起身走到机柜前，把打印纸按在机柜门上，一项一项往下核。"
+            },
+            {
+              "n": 13,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C07",
+              "text": "差的不是一点。"
+            },
+            {
+              "n": 14,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他回到终端前，把最后一组结果跑完，两条曲线合在一起。"
+            },
+            {
+              "n": 15,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C07",
+              "text": "十七分钟。"
+            },
+            {
+              "n": 16,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C07",
+              "text": "他把那十七分钟找回来了。"
+            },
+            {
+              "n": 17,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把结果存成文件，文件名一个字一个字敲进去：沈星河。"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C07",
+              "text": "名单上把他划了，数据里他还在。"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他拿起桌上的座机，把听筒握了一会儿才拨号。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C07",
+              "text": "喂。我，周烈。"
+            },
+            {
+              "n": 21,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他听着对面，把眼镜往上推了推。"
+            },
+            {
+              "n": 22,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C07",
+              "text": "他算得对。"
+            },
+            {
+              "n": 23,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C07",
+              "text": "十七分钟，不是设备的事。"
+            },
+            {
+              "n": 24,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "电话那头说了很久，他一直没出声。"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把听筒放回去，坐在椅子上没动。"
+            },
+            {
+              "n": 26,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他关掉终端，机房的绿灯一排排暗下去。"
+            }
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "sceneId": "S02",
+          "lighting": "深夜值班",
+          "characters": [
+            "C02",
+            "C08"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "飞控大厅只剩一排值班灯，环形工位空着。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "陆怀远坐在中央指挥台前，面前摊着值班表，手里捏着笔。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "座机响，他看了一眼号码，接起来。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C02",
+              "text": "复核过了？"
+            },
+            {
+              "n": 5,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他听着，手里的笔停在纸面上。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C02",
+              "text": "十七分钟。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把笔放下，靠回椅背，闭了一下眼睛。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C02",
+              "text": "你知道这十七分钟意味着什么吗。"
+            },
+            {
+              "n": 9,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他起身走到弧形大屏幕前，屏幕上挂着轨道预报线。"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C02",
+              "text": "名单我可以写回去。"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他伸手把值班表翻到新的一页。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C02",
+              "text": "指挥权，一个字不提。"
+            },
+            {
+              "n": 13,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C02",
+              "text": "但这个名字，现在值十七分钟。"
+            },
+            {
+              "n": 14,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他转身朝工位区抬手。"
+            },
+            {
+              "n": 15,
+              "kind": "line",
+              "seconds": 0.7,
+              "speaker": "C02",
+              "text": "调度。"
+            },
+            {
+              "n": 16,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "值班主任从工位区快步走过来，手里还端着杯子。"
+            },
+            {
+              "n": 17,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C02",
+              "text": "核心组名单，把沈星河加回去。"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C08",
+              "text": "加回去？"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "值班调度在平板上划了两下，抬头。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C08",
+              "text": "他现在还在走廊里坐着。"
+            },
+            {
+              "n": 21,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C02",
+              "text": "我知道。"
+            },
+            {
+              "n": 22,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "陆怀远把值班表合上，压在指挥台的角上。"
+            },
+            {
+              "n": 23,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C08",
+              "text": "那指挥权签谁？"
+            },
+            {
+              "n": 24,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "陆怀远没答，转身看向大屏幕。"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "屏幕右下角跳出一行红字：T-29:00。"
+            },
+            {
+              "n": 26,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C02",
+              "text": "二十九个小时。"
+            },
+            {
+              "n": 27,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他抬手关掉指挥台的灯，走进侧门的阴影。"
+            },
+            {
+              "n": 28,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "大厅的灯一排排暗下去，只剩那行红字亮着。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "characters": [
+            "C01",
+            "C02",
+            "C03",
+            "C08"
+          ],
+          "props": [
+            "P01"
+          ],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河把一叠皱巴巴的手稿塞进外套内侧，快步走进应急会议室。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "长桌两侧已经坐满了人，他在最靠门的位置停下，拉开椅子坐下。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把手稿从外套里抽出来，压在膝盖上。"
+            },
+            {
+              "n": 4,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "韩铎站在投影前，手里拿着遥控笔，西装笔挺。"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C03",
+              "text": "我的建议只有一句。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C03",
+              "text": "放弃空间站，保商业发射订单。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他按下遥控笔，屏幕上跳出两行数字。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C03",
+              "text": "四个人，换几百亿。"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C03",
+              "text": "这笔账，谁都算得过来。"
+            },
+            {
+              "n": 10,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "长桌两侧没人接话，有人低头翻本子。"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河把手稿的边缘捏紧，纸边皱出一道折痕。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C03",
+              "text": "这不是逞英雄的时候。"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "有人咳了一声，会议室里更安静了。"
+            },
+            {
+              "n": 14,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河站起来，椅子在地板上划出一声响。"
+            },
+            {
+              "n": 15,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C01",
+              "text": "等一下。"
+            },
+            {
+              "n": 16,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "长桌两侧的人都转过头看他。"
+            },
+            {
+              "n": 17,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C03",
+              "text": "沈工有话说？"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C01",
+              "text": "你那个账，少算了一项。"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把手稿摊在桌上，翻到磨毛了的那一页。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "C01",
+              "text": "沈砚秋，三十年前写过一页泄压法。"
+            },
+            {
+              "n": 21,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C03",
+              "text": "一个没上过天的人写的纸。"
+            },
+            {
+              "n": 22,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C03",
+              "text": "拿到应急会上来推演？"
+            },
+            {
+              "n": 23,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "桌边有人低声笑了一下。"
+            },
+            {
+              "n": 24,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C01",
+              "text": "纸上写的是数，数不认人。"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把那页纸推到终端旁，坐下来敲键盘。"
+            },
+            {
+              "n": 26,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C01",
+              "text": "给我三分钟。"
+            },
+            {
+              "n": 27,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "长桌两侧有人看表，有人交头接耳。"
+            },
+            {
+              "n": 28,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C03",
+              "text": "三分钟，够烧一壶水。"
+            },
+            {
+              "n": 29,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "屏幕上跳出红色警告：数据不匹配。"
+            },
+            {
+              "n": 30,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C08",
+              "text": "参数报错，第三行。"
+            },
+            {
+              "n": 31,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河删掉一行，重新输入，手指敲得很快。"
+            },
+            {
+              "n": 32,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C01",
+              "text": "再给我九十秒。"
+            },
+            {
+              "n": 33,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "屏幕上的数字重新滚动，一条绿线慢慢拉直。"
+            },
+            {
+              "n": 34,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "会议室安静下来，所有人都盯着那块屏幕。"
+            },
+            {
+              "n": 35,
+              "kind": "line",
+              "seconds": 0.7,
+              "speaker": "C01",
+              "text": "通了。"
+            },
+            {
+              "n": 36,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "屏幕上跳出一行绿字：舱压维持 4 小时 12 分。"
+            },
+            {
+              "n": 37,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C01",
+              "text": "四个小时，够他们撑过二次风暴。"
+            },
+            {
+              "n": 38,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "长桌两侧安静了两秒。"
+            },
+            {
+              "n": 39,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "陆怀远从主位站起来，抬手拍了两下。"
+            },
+            {
+              "n": 40,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "掌声从长桌尽头响起来，连成一片。"
+            },
+            {
+              "n": 41,
+              "kind": "line",
+              "seconds": 0.7,
+              "speaker": "C03",
+              "text": "沈工。"
+            },
+            {
+              "n": 42,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C03",
+              "text": "这份推演，原始数据源在哪。"
+            },
+            {
+              "n": 43,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "韩铎把遥控笔收进口袋，眼睛没离开他。"
+            },
+            {
+              "n": 44,
+              "kind": "line",
+              "seconds": 1.8,
+              "speaker": "C01",
+              "text": "在我爷爷的纸上。"
+            },
+            {
+              "n": 45,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "韩铎没有反驳，转身走出会议室。"
+            },
+            {
+              "n": 46,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他在门口停了一下。"
+            },
+            {
+              "n": 47,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他回头看了沈星河一眼，脸上没有笑。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 6,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S01",
+          "lighting": "警报状态",
+          "characters": [
+            "C05"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "天工站舱内，警报灯一闪一闪，苏晴扶着舱壁往舱内深处挪。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她停下来，回头看了一眼后面的舱段。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "后舱的座椅上，一条安全带扣着，椅子上没有人。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 0.7,
+              "speaker": "C05",
+              "text": "地面。"
+            },
+            {
+              "n": 5,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她伸手拍了一下通讯器，耳机里全是沙沙的电流声。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 1.8,
+              "speaker": "C05",
+              "text": "天工站呼叫地面。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她用力按住通讯键，另一只手撑着舱壁。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C05",
+              "text": "第一次天地通话，请求回话。"
+            },
+            {
+              "n": 9,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "舱里的灯闪了两下，稳住了。"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C05",
+              "text": "舱里……"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她把额头贴在舱壁上，喘了一口气。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C05",
+              "text": "你们听，舱里还有一个人。"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她身后的舱段里，一个储物袋轻轻晃了一下。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C05",
+              "text": "谁在那儿。"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "屏幕上的波形拉直成一条线，杂音一下子变大。"
+            },
+            {
+              "n": 16,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "她张了张嘴，没再说出话，手从通讯键上滑下来。"
+            },
+            {
+              "n": 17,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "耳机里只剩电流声，警报灯还在闪。"
+            }
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "characters": [
+            "C01",
+            "C02",
+            "C08"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "飞控大厅里，通讯台前围了几个人，没人说话。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度把那段录音倒回去，又放了一遍。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "耳机里传出苏晴的声音，断断续续，全是杂音。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C02",
+              "text": "再放一遍。"
+            },
+            {
+              "n": 5,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度把录音从头放起，音量拉到最大。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "C08",
+              "text": "确认，她说的是：舱里还有一个人。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "大厅里几个人同时抬头。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 1.1,
+              "speaker": "C02",
+              "text": "乘组几个。"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 0.7,
+              "speaker": "C08",
+              "text": "三个。"
+            },
+            {
+              "n": 10,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河往前迈了一步，又停住。"
+            },
+            {
+              "n": 11,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C01",
+              "text": "舱里三个人，她说还有一个人。"
+            },
+            {
+              "n": 12,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度调出乘组名单，一行一行往下核。"
+            },
+            {
+              "n": 13,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C08",
+              "text": "三个人都在名单上，一个不多。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 1.6,
+              "speaker": "C01",
+              "text": "那第四个是谁。"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "大厅里没人回答，只有空调的风声。"
+            },
+            {
+              "n": 16,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C01",
+              "text": "补录名单呢。"
+            },
+            {
+              "n": 17,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度翻出补录单，一页一页往下扫。"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "C08",
+              "text": "三次补录，四个名字，一个都对不上。"
+            },
+            {
+              "n": 19,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C02",
+              "text": "那段话说的是编号吗。"
+            },
+            {
+              "n": 20,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度把录音倒回报话那一段，把波形放大。"
+            },
+            {
+              "n": 21,
+              "kind": "line",
+              "seconds": 1.8,
+              "speaker": "C08",
+              "text": "报的是乘组编号。"
+            },
+            {
+              "n": 22,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C08",
+              "text": "用的是指令长的号。"
+            },
+            {
+              "n": 23,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "沈星河转过身，看向陆怀远。"
+            },
+            {
+              "n": 24,
+              "kind": "line",
+              "seconds": 4.2,
+              "speaker": "C01",
+              "text": "名单上没有的人，怎么会用乘组编号报话。"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "陆怀远没有回答，盯着屏幕上那条拉直的波形。"
+            },
+            {
+              "n": 26,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他把手按在通讯台上，指节压在台面上。"
+            },
+            {
+              "n": 27,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C02",
+              "text": "把这段录音封起来。"
+            },
+            {
+              "n": 28,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C02",
+              "text": "查清楚之前，不许外传。"
+            },
+            {
+              "n": 29,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "调度把录音停在最后半句上，后面的杂音一直响。"
+            },
+            {
+              "n": 30,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "大屏幕上的倒计时跳了一格，红字亮着。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

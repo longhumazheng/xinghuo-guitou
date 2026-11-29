@@ -1,0 +1,2131 @@
+{
+  "source": "星火归途",
+  "promptLang": "zh",
+  "params": {
+    "maxSegmentSeconds": 15,
+    "minCutSeconds": 2,
+    "maxCutSeconds": 5,
+    "maxOnScreen": 3,
+    "tolerance": 0.15
+  },
+  "episodes": [
+    {
+      "ep": 25,
+      "segments": [
+        {
+          "id": "E25-01",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 10.00 秒处；图 4（来自镜头 4）对齐目标视频 12.30 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，\n[镜头 3] 于 00:10.000，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 轨道回来了。</d>；一名白发的中年总师说：<d>[Chinese] 姿态呢。</d>\n[镜头 4] 于 00:12.300，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 稳。</d>；一名白发的中年总师说：<d>[Chinese] 燃料还剩多少。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 2.31,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01",
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 2.01,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E25-02",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.40 秒处；图 3（来自镜头 3）对齐目标视频 8.40 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 一格半。</d>\n[镜头 2] 于 00:03.400，固定镜头，\n[镜头 3] 于 00:08.400，镜头平稳跟拍，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话，一名扛着摄像机的年轻女性说：<d>[Chinese] 全球信号都通了。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 3.39,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                12
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 4.28,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C06"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名扛着摄像机的年轻女性 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E25-03",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名白发的中年总师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 2.90 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 镜头给我。</d>；一名扛着摄像机的年轻女性说：<d>[Chinese] 三号机位，舱内。</d>\n[镜头 2] 于 00:02.900，固定镜头，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 切。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 2.91,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02",
+                "C06"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                18
+              ],
+              "seconds": 2.94,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E25-04",
+          "sceneIndex": 2,
+          "sceneId": "S01",
+          "lighting": "正常运行",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 10.00 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，\n[镜头 3] 于 00:10.000，镜头平稳跟拍，画面停在此前的机位，一名短发女航天员开口说话，一名短发女航天员说：<d>[Chinese] 地面，看得见吗。</d>；一名短发女航天员说：<d>[Chinese] 天工号，归位。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [
+                "P05"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [
+                "P05"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 3.41,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [
+                "P05"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名短发女航天员开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名短发女航天员 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E25-05",
+          "sceneIndex": 2,
+          "sceneId": "S01",
+          "lighting": "正常运行",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "目标视频在 0.00 秒处完全参照图 1（来自镜头 1）。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                7,
+                7
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [
+                "P05"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E25-06",
+          "sceneIndex": 3,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 8.80 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 全体，敬礼。</d>\n[镜头 3] 于 00:08.800，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 3.83,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E25-07",
+          "sceneIndex": 3,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名白发的中年总师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.20 秒处；图 3（来自镜头 3）对齐目标视频 7.20 秒处；图 4（来自镜头 4）对齐目标视频 10.60 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 礼毕。</d>\n[镜头 2] 于 00:03.200，固定镜头，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话，一名扛着摄像机的年轻女性说：<d>[Chinese] 收视破纪录了。</d>\n[镜头 3] 于 00:07.200，镜头平稳跟拍，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话，一名扛着摄像机的年轻女性说：<d>[Chinese] 我关了。</d>\n[镜头 4] 于 00:10.600，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 记一下时间。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 3.17,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 4.06,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C06"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名扛着摄像机的年轻女性 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                12
+              ],
+              "seconds": 3.39,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C06"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名扛着摄像机的年轻女性开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名扛着摄像机的年轻女性 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 3.83,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E25-08",
+          "sceneIndex": 3,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名白发的中年总师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.20 秒处；图 3（来自镜头 3）对齐目标视频 8.20 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 记了。</d>\n[镜头 2] 于 00:03.200，固定镜头，\n[镜头 3] 于 00:08.200，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 3.17,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                18
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E25-09",
+          "sceneIndex": 3,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名白发的中年总师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 4.30 秒处；图 3（来自镜头 3）对齐目标视频 7.50 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 这里没我的事了。</d>\n[镜头 2] 于 00:04.300，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 陆总。</d>\n[镜头 3] 于 00:07.500，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 你写的方案，救了三个人。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                21,
+                22
+              ],
+              "seconds": 4.28,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                23,
+                24
+              ],
+              "seconds": 3.17,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                25
+              ],
+              "seconds": 2.71,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E25-10",
+          "sceneIndex": 3,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名白发的中年总师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 4.90 秒处；图 3（来自镜头 3）对齐目标视频 9.90 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话，一名白发的中年总师说：<d>[Chinese] 方案是老的，人是新的。</d>\n[镜头 2] 于 00:04.900，固定镜头，\n[镜头 3] 于 00:09.900，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 韩铎没来。</d>；一名白发的中年总师说：<d>[Chinese] 他不会来。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                26,
+                27
+              ],
+              "seconds": 4.94,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名白发的中年总师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名白发的中年总师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                28,
+                29
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                30,
+                31
+              ],
+              "seconds": 2.31,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01",
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 26,
+      "segments": [
+        {
+          "id": "E26-01",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 10.00 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，\n[镜头 3] 于 00:10.000，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E26-02",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 2.50 秒处；图 3（来自镜头 3）对齐目标视频 4.80 秒处；图 4（来自镜头 4）对齐目标视频 7.30 秒处；图 5（来自镜头 5）对齐目标视频 10.00 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 审计组在楼下。</d>；一名穿深色西装的中年男子说：<d>[Chinese] 我知道。</d>\n[镜头 2] 于 00:02.500，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 你不走。</d>；一名穿深色西装的中年男子说：<d>[Chinese] 走到哪儿去。</d>\n[镜头 3] 于 00:04.800，镜头平稳跟拍，\n[镜头 4] 于 00:07.300，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 三十七份断供，全在这儿。</d>\n[镜头 5] 于 00:10.000，镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 背面那行编号，你见过。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 2.51,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 2.31,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                11
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.71,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 4.94,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E26-03",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 2.00 秒处；图 3（来自镜头 3）对齐目标视频 7.00 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 工号。</d>；一名穿深色西装的中年男子说：<d>[Chinese] 我父亲的。</d>\n[镜头 2] 于 00:02.000，固定镜头，\n[镜头 3] 于 00:07.000，镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 三线基地，一九七一年。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 2,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                18
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 4.94,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E26-04",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.60 秒处；图 3（来自镜头 3）对齐目标视频 8.60 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 哪个是他。</d>\n[镜头 2] 于 00:03.600，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 最左边，个子最高那个。</d>\n[镜头 3] 于 00:08.600，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 胸前的牌子有编号。</d>；一名穿深色西装的中年男子说：<d>[Chinese] 和终止函背面一样。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                21,
+                22
+              ],
+              "seconds": 3.61,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                23,
+                24
+              ],
+              "seconds": 4.94,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                26
+              ],
+              "seconds": 4.01,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E26-05",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 8.80 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 你早就知道。</d>\n[镜头 3] 于 00:08.800，镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 我签第一份断供的时候就知道。</d>；一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 那你还签。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                27,
+                28
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                29,
+                30
+              ],
+              "seconds": 3.83,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                31,
+                32
+              ],
+              "seconds": 4.31,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03",
+                "C01"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E26-06",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名穿深色西装的中年男子位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.80 秒处；图 3（来自镜头 3）对齐目标视频 7.40 秒处；图 4（来自镜头 4）对齐目标视频 10.80 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 签了，我父亲的名字能从档案里抹掉。</d>\n[镜头 2] 于 00:03.800，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 抹掉了吗。</d>\n[镜头 3] 于 00:07.400，镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 抹不掉。</d>\n[镜头 4] 于 00:10.800，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 进来。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                33,
+                33
+              ],
+              "seconds": 3.81,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                34,
+                35
+              ],
+              "seconds": 3.61,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                36,
+                37
+              ],
+              "seconds": 3.39,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                38,
+                39
+              ],
+              "seconds": 3.17,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E26-07",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 8.20 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 文件都在桌上，按时间排好了。</d>\n[镜头 3] 于 00:08.200，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                40,
+                41
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                42,
+                42
+              ],
+              "seconds": 3.21,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                43,
+                44
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E26-08",
+          "sceneIndex": 1,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名穿深色西装的中年男子位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.20 秒处；图 3（来自镜头 3）对齐目标视频 7.70 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 沈工。</d>\n[镜头 2] 于 00:03.200，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 那张照片，你留着。</d>\n[镜头 3] 于 00:07.700，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                45,
+                46
+              ],
+              "seconds": 3.17,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                47,
+                48
+              ],
+              "seconds": 4.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [
+                "P03"
+              ],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                49,
+                49
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [
+                "P03"
+              ],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 27,
+      "segments": [
+        {
+          "id": "E27-01",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 8.20 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 我们请求共享风暴与轨道数据。</d>\n[镜头 3] 于 00:08.200，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 共享到什么程度。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                3
+              ],
+              "seconds": 3.21,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C10"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                4,
+                5
+              ],
+              "seconds": 4.28,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E27-02",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名穿深色西装的西方中年男子位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 4.50 秒处；图 3（来自镜头 3）对齐目标视频 9.00 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 全部。实时。</d>；一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 全部，包括我们测控站的坐标。</d>\n[镜头 2] 于 00:04.500，固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 坐标我们可以不看。</d>\n[镜头 3] 于 00:09.000，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 这是我们拿命换的。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                6,
+                7
+              ],
+              "seconds": 4.51,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C10",
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                8,
+                9
+              ],
+              "seconds": 4.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C10"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                10,
+                11
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E27-03",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名穿深色西装的西方中年男子位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.80 秒处；图 3（来自镜头 3）对齐目标视频 8.80 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 我知道。</d>；一名穿深色西装的西方中年男子说：<d>[Chinese] 所以我来这里，不是发邮件。</d>\n[镜头 2] 于 00:03.800，固定镜头，\n[镜头 3] 于 00:08.800，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 参数脱敏，时间不改。</d>；一名穿深色西装的西方中年男子说：<d>[Chinese] 我们要的是时间。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                12,
+                13
+              ],
+              "seconds": 3.81,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C10"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                14,
+                15
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                16,
+                17
+              ],
+              "seconds": 4.01,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01",
+                "C10"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E27-04",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 3.80 秒处；图 3（来自镜头 3）对齐目标视频 7.90 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 签字要担责。</d>\n[镜头 2] 于 00:03.800，固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 责任我们分担。</d>\n[镜头 3] 于 00:07.900，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                18,
+                19
+              ],
+              "seconds": 3.83,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                20,
+                21
+              ],
+              "seconds": 4.06,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C10"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                22,
+                23
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        },
+        {
+          "id": "E27-05",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 2.50 秒处；图 3（来自镜头 3）对齐目标视频 5.40 秒处；图 4（来自镜头 4）对齐目标视频 10.10 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:02.500，固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 数据捂在手里，只能救一次。</d>\n[镜头 3] 于 00:05.400，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 放出去，能救所有人。</d>\n[镜头 4] 于 00:10.100，固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话，一名穿深色西装的西方中年男子说：<d>[Chinese] 谢谢。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                24,
+                24
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                25
+              ],
+              "seconds": 2.91,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                26,
+                27
+              ],
+              "seconds": 4.72,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                28,
+                29
+              ],
+              "seconds": 3.17,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C10"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的西方中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的西方中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E27-06",
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "白天值班",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "目标视频在 0.00 秒处完全参照图 1（来自镜头 1）。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                30,
+                30
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E27-07",
+          "sceneIndex": 2,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "主体位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 5.00 秒处；图 3（来自镜头 3）对齐目标视频 7.50 秒处；图 4（来自镜头 4）对齐目标视频 10.20 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，\n[镜头 2] 于 00:05.000，固定镜头，\n[镜头 3] 于 00:07.500，镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 这是断供链条的全部证据。</d>\n[镜头 4] 于 00:10.200，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 三十七份，一份不少。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                3
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                4,
+                4
+              ],
+              "seconds": 2.71,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 4.72,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E27-08",
+          "sceneIndex": 2,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名戴黑框眼镜的年轻工程师位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 2.00 秒处；图 3（来自镜头 3）对齐目标视频 5.60 秒处；图 4（来自镜头 4）对齐目标视频 10.10 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 你数过。</d>；一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 你留着。</d>\n[镜头 2] 于 00:02.000，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 留着没用。</d>\n[镜头 3] 于 00:05.600，镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话，一名戴黑框眼镜的年轻工程师说：<d>[Chinese] 这是你父亲的名字。</d>\n[镜头 4] 于 00:10.100，固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 他签的第一份合同。</d>\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 2,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 3.61,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                12
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，画面停在此前的机位，一名戴黑框眼镜的年轻工程师开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "一名戴黑框眼镜的年轻工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 4.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "固定镜头，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "E27-09",
+          "sceneIndex": 2,
+          "sceneId": "S05",
+          "lighting": "白天办公",
+          "blocking": "一名穿深色西装的中年男子位于画面中央偏右，环境占画面左侧三分之二，人物与背景设备相距约两步。",
+          "soundscape": "机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动",
+          "music": "极低音量的持续弦乐，速度很慢",
+          "h3Prompt": "参考图与目标视频的对齐——图 1（来自镜头 1）对齐目标视频 0.00 秒处；图 2（来自镜头 2）对齐目标视频 4.70 秒处；图 3（来自镜头 3）对齐目标视频 9.70 秒处。\n\n整体视听描述：\n[镜头 1] 画面从 <Picture 1> 开始：镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话，一名穿深色西装的中年男子说：<d>[Chinese] 剩下的事，交给程序。</d>\n[镜头 2] 于 00:04.700，固定镜头，\n[镜头 3] 于 00:09.700，镜头平稳跟拍，\n\n整体音景：机房的低频嗡鸣、脚步与衣料摩擦声，键盘与纸页的细小响动\n\n非叙事配乐：极低音量的持续弦乐，速度很慢",
+          "cuts": [
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 4.72,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "全景，",
+              "shot": "镜头缓慢推近，画面停在此前的机位，一名穿深色西装的中年男子开口说话",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "一名穿深色西装的中年男子 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                18
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，",
+              "shot": "固定镜头，",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画面主体",
+              "focus": "锁定人物与手中物件",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Tracking Shot",
+              "characters": [],
+              "props": [],
+              "frame": "特写，",
+              "shot": "镜头平稳跟拍，",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "空景 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "画面主体",
+              "focus": "锁定人物面部",
+              "stability": "slight-shake"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

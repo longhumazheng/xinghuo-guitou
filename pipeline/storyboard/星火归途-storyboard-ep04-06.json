@@ -1,0 +1,2306 @@
+{
+  "source": "星火归途",
+  "promptLang": "en",
+  "params": {
+    "maxSegmentSeconds": 15,
+    "minCutSeconds": 2,
+    "maxCutSeconds": 5,
+    "maxOnScreen": 3,
+    "tolerance": 0.15
+  },
+  "episodes": [
+    {
+      "ep": 4,
+      "segments": [
+        {
+          "id": "E04-01",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "中景，深夜超算机房的冷通道里，周烈穿深色旧夹克、戴黑框眼镜，一手捏着一张打印名单向画面纵深走，两侧是亮着绿灯的黑色机柜",
+              "shot": "镜头从背后平稳跟随一名头发花白的老年工程师，他一手捏着一张纸向前走，肩膀微沉，脚步落在金属地面上，通道两侧的机柜指示灯一路掠过",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "老年工程师 + 背后平视跟随",
+              "composition": "中心构图",
+              "eyeline": "通道深处",
+              "focus": "锁定人物背影与手中纸张",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 3.4,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，机房终端桌前，周烈在终端前坐下，一只手把名单挪到键盘边，另一只手伸向键盘，屏幕的绿光打在他的镜片上",
+              "shot": "镜头缓慢推近一名戴眼镜的老年工程师在终端前坐下，他把纸挪到键盘边上，抬手落向键盘，屏幕的绿光映在他的镜片上；他声音沙哑，像是说给自己听",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的数据",
+              "focus": "锁定镜片上的绿光",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 3.8,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈的手在键盘上一个一个敲下参数，指节抬起落下，屏幕上参数行逐行亮起",
+              "shot": "镜头固定不动，一只手在键盘上缓慢地逐键敲下，指节抬起又落下，屏幕上一行行参数亮起；他盯着屏幕开口说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "双手与键盘 + 俯视 45°",
+              "composition": "对角线",
+              "eyeline": "落下的手指",
+              "focus": "锁定敲键的手指",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                7,
+                7
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，屏幕上一条跑到一半停住的曲线，纸页的一角正在翻过",
+              "shot": "镜头固定，屏幕上的曲线跑到一半停在原处，一只手从画面下方伸进来把纸翻过一页，纸角掠过大半画面",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕与纸页 + 俯视 30°",
+              "composition": "三分法",
+              "eyeline": "停住的曲线",
+              "focus": "锁定翻动的纸页",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.40-second mark of the target video; Picture 4 (from Shot 4) aligns with the 12.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a tracking shot follows a grey-haired old engineer in a dark worn jacket from behind as he walks down a narrow server-room aisle, a crumpled printed sheet held in one hand, black racks of blinking green lights sliding past on both sides.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a slow push in as the grey-haired engineer sits down at a terminal, shifting the printed sheet aside with one hand and reaching for the keyboard, green screen light on his glasses; in a hoarse voice, almost to himself, he says: <d>[Chinese] 从头核。</d>\n[Shot 3] At 00:08.400, the camera cuts to <Picture 3>: a static shot on a hand typing one key at a time on the keyboard, knuckles rising and falling, rows of parameters lighting up on screen; he says under his breath: <d>[Chinese] 第一组，跑。</d>\n[Shot 4] At 00:12.200, the camera cuts to <Picture 4>: a static shot of a curve halting halfway across the monitor as a hand enters from the bottom of frame and flips a page over, its corner sweeping past.\n\noverall_soundscape: Low hum of cooling fans in a server room at night, footsteps echoing on a metal floor, faint electrical whine from rack indicator lights, the soft slap of paper pressed onto a desk.\n\nnon_diegetic_music: Sustained low strings at a very slow tempo, close to silence.",
+          "blocking": "冷通道里只有周烈一人：他在画面中央偏右、背对镜头向机柜间深处走，通道尽头是一排亮着绿灯的黑色机柜，人与机柜相距约三步；左侧是终端桌，右侧是金属门框。",
+          "soundscape": "深夜机房的风扇低频嗡鸣，金属地面上的脚步回声，机柜指示灯的细微电流声，纸张被按在桌面上的轻响",
+          "music": "极低音量的持续弦乐，速度很慢"
+        },
+        {
+          "id": "E04-02",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                8,
+                9
+              ],
+              "seconds": 3.8,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈皱眉盯着屏幕，一只手停在键盘上方不动，屏幕上两组曲线并排压在同一块屏上",
+              "shot": "镜头缓慢推近一名戴眼镜的老年工程师，他眉头收紧，手停在键盘上方不动，屏幕上两组曲线并排挤在一起；他低声说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "屏幕上的两组曲线",
+              "focus": "锁定他收紧的眉头",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                10,
+                11
+              ],
+              "seconds": 4.1,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈摘下眼镜用袖口擦拭镜片，屏幕的光落在他没有镜片的眼睛上",
+              "shot": "镜头固定，老年工程师抬手摘下眼镜，用袖口擦了两下镜片，又举回眼前戴上，目光一直没有离开屏幕；他说话时声音很轻",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "手中的镜片",
+              "focus": "锁定袖口擦过镜片的动作",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "全景，机柜前的周烈一手把打印纸按在机柜门上，一手在纸上往下点，身后是成排的机柜",
+              "shot": "镜头固定，老年工程师从终端前起身走到机柜旁，把纸按在机柜门上，另一只手在纸面上一行一行往下点",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "老年工程师 + 侧后方平视",
+              "composition": "对角线",
+              "eyeline": "按在机柜门上的纸",
+              "focus": "锁定纸面与手指",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 4.1,
+              "size": "extreme-close",
+              "camera": "Push In",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "大特写，周烈的手指压着纸面上的一行数字，指腹把纸压出一道浅窝",
+              "shot": "镜头缓慢推近一只手指压在纸面的一行数字上，指尖压出一道浅窝，随后这只手收回去，人转身走回终端坐下，屏幕上两条曲线向中间合拢；他手指点在纸上开口",
+              "lens": "100mm 微距，极浅景深",
+              "cameraPosition": "手指与纸面 + 俯视 45°",
+              "composition": "中心构图",
+              "eyeline": "纸上的数字",
+              "focus": "锁定指尖压出的浅窝",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.80-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.90-second mark of the target video; Picture 4 (from Shot 4) aligns with the 10.40-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in on the old engineer as his brow tightens and his hand freezes above the keyboard, two sets of curves crowding one monitor; he says quietly: <d>[Chinese] 这个数不对。</d>\n[Shot 2] At 00:03.800, the camera cuts to <Picture 2>: a static shot as the old engineer lifts his glasses off, wipes the lenses twice on his sleeve, then sets them back on his nose without taking his eyes off the monitor; he says very softly: <d>[Chinese] 不是设备老化。</d>\n[Shot 3] At 00:07.900, the camera cuts to <Picture 3>: a static shot, wide, as the old engineer rises from the terminal, crosses to a rack, presses the sheet flat against the rack door and runs one finger down the page line by line.\n[Shot 4] At 00:10.400, the camera cuts to <Picture 4>: a slow push in on a fingertip pressing one line of the sheet against the rack door, denting the paper, then the hand withdraws and the man returns to the terminal where two curves converge on screen; he says flatly: <d>[Chinese] 差的不是一点。</d>\n\noverall_soundscape: Steady low fan noise from the racks, keyboard clicks, paper turning, the faint scrape of glasses against skin.\n\nnon_diegetic_music: Held low strings at an extremely slow tempo, kept under the room tone.",
+          "blocking": "周烈始终在画面中央偏左的终端前，屏幕朝向观众这一侧，纸页在桌面右侧；机柜在他身后三步处，横向排开占满背景。",
+          "soundscape": "机柜风扇的均匀低频，键盘敲击声，纸页翻动声，眼镜腿擦过耳廓的轻响",
+          "music": "持续低音弦乐，速度极慢，音量压在环境声之下"
+        },
+        {
+          "id": "E04-03",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 3.81,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈坐在终端前身体微微前倾，两条合拢的曲线在他身后的屏幕上，屏幕光落在他的脸上",
+              "shot": "镜头固定，老年工程师坐在终端前身体微微前倾，屏幕的光落在他脸上；他先低声报出一个数字，停了一下又补上一句",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "屏幕上合拢的曲线",
+              "focus": "锁定他的嘴与眼睛",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                17
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，屏幕上的保存框，光标停在一行文件名后面一闪一闪",
+              "shot": "镜头缓慢推近屏幕上的保存框，一只手在键盘上一下一下敲，光标后面的字符一个一个多出来",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕与双手 + 俯视 30°",
+              "composition": "三分法",
+              "eyeline": "光标后的字符",
+              "focus": "锁定闪烁的光标",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                18,
+                18
+              ],
+              "seconds": 3.31,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈把笔放在桌面上，抬眼看向屏幕，肩膀松下来一点",
+              "shot": "镜头固定，老年工程师把笔放在桌面上，抬起眼睛看向屏幕，肩膀松下来一点；他说话时很平静",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "屏幕",
+              "focus": "锁定放下的笔与抬起的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 4.1,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "中景，周烈伸手拿起桌上的座机听筒，握着没有立刻拨号，机身就在键盘旁边",
+              "shot": "镜头固定，老年工程师伸手拿起桌上座机的听筒，在手里握了一会儿，才把手指按上拨号键，然后把听筒贴到耳边开口",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "对角线",
+              "eyeline": "手中的听筒",
+              "focus": "锁定握听筒的手",
+              "stability": "slight-shake"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.80-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.30-second mark of the target video; Picture 4 (from Shot 4) aligns with the 9.60-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, close, of the old engineer leaning slightly toward the monitor, its glow on his face; he speaks very low: <d>[Chinese] 十七分钟。</d> <d>[Chinese] 他把那十七分钟找回来了。</d>\n[Shot 2] At 00:03.800, the camera cuts to <Picture 2>: a slow push in on a save dialog as one key at a time adds characters to the file-name field, the cursor blinking after each stroke.\n[Shot 3] At 00:06.300, the camera cuts to <Picture 3>: a static shot as the old engineer sets his pen down on the desk and lifts his eyes to the monitor, his shoulders easing; he says: <d>[Chinese] 名单上把他划了，数据里他还在。</d>\n[Shot 4] At 00:09.600, the camera cuts to <Picture 4>: a static shot, medium, as he picks up the desk phone receiver, holds it in his hand for a moment, then presses the dial keys and speaks into it: <d>[Chinese] 喂。我，周烈。</d>\n\noverall_soundscape: Low server-room hum, quiet after the typing stops, plastic creak of a receiver lifted off a desk phone, then dial tones.\n\nnon_diegetic_music: Low strings moving up one step, still very quiet.",
+          "blocking": "周烈坐在画面中央偏右的终端前，屏幕正对他；座机在画面左下角的桌面上，与他的右手相距约一臂；背景是成排机柜。",
+          "soundscape": "机房低频嗡鸣，键盘敲击声停止后的安静，座机听筒被拿起的塑料摩擦声，拨号音",
+          "music": "低音弦乐缓慢推进一格，音量仍很轻"
+        },
+        {
+          "id": "E04-04",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                21,
+                21
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈把听筒贴在耳边听着，另一只手把眼镜往鼻梁上推",
+              "shot": "镜头固定，老年工程师把听筒贴在耳边听着，另一只手抬起把眼镜往鼻梁上推了推",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "前方",
+              "focus": "锁定推眼镜的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                22,
+                23
+              ],
+              "seconds": 3.81,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "特写，周烈对着听筒说话，机房的绿灯在他背后的暗处虚成一片",
+              "shot": "镜头缓慢推近他的脸，他对着听筒一口气说完一句，停了半拍又补一句",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "老年工程师 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "前方",
+              "focus": "锁定他的嘴",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                24,
+                24
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "中景，周烈握着听筒一动不动，身后一排排机柜指示灯亮着",
+              "shot": "镜头固定，老年工程师握着听筒一动不动，只有喉结动了一下，背后的机柜灯一排排亮着",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "老年工程师 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "前方暗处",
+              "focus": "锁定他握听筒的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                26
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C07"
+              ],
+              "props": [],
+              "frame": "全景，周烈坐在终端前，机房的一排排绿灯正在依次熄灭，他的轮廓沉进暗处",
+              "shot": "镜头缓慢拉远，老年工程师把听筒放回座机，坐着没动，抬手按下终端的开关，一排排绿灯依次暗下去，机房沉进暗处",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "老年工程师 + 侧后方平视",
+              "composition": "中心构图",
+              "eyeline": "暗下去的机柜",
+              "focus": "锁定依次熄灭的指示灯",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.30-second mark of the target video; Picture 4 (from Shot 4) aligns with the 8.80-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, close, as the old engineer holds the receiver to his ear, listening, and pushes his glasses up his nose with his free hand.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a slow push in on his face as he speaks into the receiver in one breath, pauses half a beat, then adds a second sentence: <d>[Chinese] 他算得对。</d> <d>[Chinese] 十七分钟，不是设备的事。</d>\n[Shot 3] At 00:06.300, the camera cuts to <Picture 3>: a static shot, medium, as he holds the receiver without moving, only his throat working, rows of rack lights behind him.\n[Shot 4] At 00:08.800, the camera cuts to <Picture 4>: a slow pull out as he sets the receiver back on the phone, stays seated, then presses the terminal switch; row after row of green lights go dark and the room sinks into shadow.\n\noverall_soundscape: A faint voice leaking from the receiver, low fan hum, a chair creaking under weight, and finally a run of soft relay clicks as the terminal shuts down.\n\nnon_diegetic_music: Low strings drawn out long, fading almost to silence at the end.",
+          "blocking": "周烈坐在终端前、画面中央偏右，听筒贴在右耳；身后三排机柜的绿灯横贯背景，机房深度约十步，暗处看不见尽头。",
+          "soundscape": "听筒里极轻的说话声，机房风扇的低频，椅子靠背被压出的轻响，最后是终端关机时一排排继电器的轻响",
+          "music": "低音弦乐拖长，尾段渐弱至几乎无声"
+        },
+        {
+          "id": "E04-05",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "extreme-wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "大远景，深夜的飞控大厅只有一排值班灯亮着，成排环形工位空着，中央指挥台前坐着一个穿深色制服的白发男人",
+              "shot": "镜头固定不动，空旷的大厅里只有一排值班灯亮着，成排的空工位向远处延伸，画面中央的指挥台前坐着一个白发男人",
+              "lens": "24mm 广角，大景深",
+              "cameraPosition": "大厅 + 高位俯视 20°",
+              "composition": "对称",
+              "eyeline": "面前的台面",
+              "focus": "锁定指挥台前的白发男人",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 3.6,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远伸手接起座机，听筒贴到耳边，另一只手里还捏着笔",
+              "shot": "镜头缓慢推近，白发男人伸手把座机听筒拿起来贴到耳边，看了一眼号码，开口说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "听筒",
+              "focus": "锁定他接电话的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 3.6,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远手里的笔停在一页值班表的纸面上，笔尖压出一个点",
+              "shot": "镜头固定，一只手捏着的笔停在一页表格上不动，笔尖压着纸面；他重复了一遍刚才听到的话，声音低沉",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "手与笔 + 俯视 30°",
+              "composition": "对角线",
+              "eyeline": "纸面",
+              "focus": "锁定笔尖压出的点",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.60-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, extreme wide, of the empty flight-control hall at night: a single row of duty lights, rows of unmanned consoles stretching into the dark, and one white-haired man seated at the central console.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a slow push in as the white-haired man lifts the receiver to his ear after a glance at the number, and speaks: <d>[Chinese] 复核过了？</d>\n[Shot 3] At 00:08.600, the camera cuts to <Picture 3>: a static shot, close, of a pen halting on a printed duty roster, its tip pressing a dot into the paper; he repeats what he just heard in a low voice: <d>[Chinese] 十七分钟。</d>\n\noverall_soundscape: Air-conditioning hum in a vast empty hall, a desk phone ringing twice, a receiver lifting, a pen tip pressing into paper.\n\nnon_diegetic_music: A single quiet low string line, unfolding slowly.",
+          "blocking": "深夜大厅空旷：陆怀远一人坐在画面中央偏左的指挥台后，台面朝向他，大屏在他身后约十步；画面右侧远处是熄了灯的环形工位，一排值班灯从头顶斜贯画面。",
+          "soundscape": "空旷大厅里的空调低频，座机铃声两响，听筒被拿起的声音，笔尖压在纸面上的轻响",
+          "music": "一条很轻的低音弦乐，缓慢铺开"
+        },
+        {
+          "id": "E04-06",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                7,
+                7
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远把笔放下，靠回椅背，闭上眼睛，胸口起伏一次",
+              "shot": "镜头固定，白发男人松手把笔放在桌上，身体靠回椅背，闭上眼睛，胸口起伏一次",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "闭眼",
+              "focus": "锁定他的侧脸与肩线",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                8,
+                8
+              ],
+              "seconds": 3.31,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远睁开眼，视线落在前方某处，下颌绷着",
+              "shot": "镜头缓慢推近，他睁开眼，视线落在前方某处；他说话的语气不像在问人",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "前方某处",
+              "focus": "锁定他睁开的眼睛",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 4.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "全景，陆怀远起身走向弧形大屏幕，屏幕上一条轨道预报线横过画面",
+              "shot": "镜头固定，白发男人从指挥台后站起来，走向弧形的巨幅屏幕，屏幕上一条轨道预报线横过画面，他站定，慢慢开口",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "陆怀远与大屏 + 侧后方平视",
+              "composition": "对角线",
+              "eyeline": "屏幕上的轨道线",
+              "focus": "锁定他站定的背影与屏幕",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                11
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远的手把值班表翻到新的一页压平，他的侧脸仍对着屏幕",
+              "shot": "镜头缓慢推近，一只手把桌上的值班表翻到新的一页，压平，掌根在纸面上按了一下，人没有回头",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "手与值班表 + 俯视 30°",
+              "composition": "三分法",
+              "eyeline": "纸面",
+              "focus": "锁定翻页的手",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 5.80-second mark of the target video; Picture 4 (from Shot 4) aligns with the 10.30-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as he lets the pen drop to the desk, leans back in the chair and closes his eyes, his chest rising once.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a slow push in as he opens his eyes and stares straight ahead; he speaks in a tone that is not really asking: <d>[Chinese] 你知道这十七分钟意味着什么吗。</d>\n[Shot 3] At 00:05.800, the camera cuts to <Picture 3>: a static shot, wide, as he rises from the console and walks toward the curved giant screen, a predicted orbit line crossing it, and stops; he speaks slowly: <d>[Chinese] 名单我可以写回去。</d>\n[Shot 4] At 00:10.300, the camera cuts to <Picture 4>: a slow push in on a hand flipping the duty roster to a fresh page and flattening it, the heel of the palm pressing down, the man not turning around.\n\noverall_soundscape: A chair creaking under weight, footsteps echoing across the empty hall, low fan noise from the giant screen, paper turning softly.\n\nnon_diegetic_music: Low strings dropping a semitone, tempo even slower.",
+          "blocking": "陆怀远在画面中央偏左，指挥台在他身前；弧形大屏占据画面右侧纵深，他与屏幕相距约十步，走过去要三步；值班表摊在他手边。",
+          "soundscape": "椅背被压出的轻响，脚步走过空旷大厅的回声，大屏散热风扇的低鸣，纸页被翻动的沙沙声",
+          "music": "低音弦乐降半音，节奏更慢"
+        },
+        {
+          "id": "E04-07",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.21,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远的侧脸映着屏幕的光，嘴唇动了一下，眼睛没有离开屏幕上的轨道线",
+              "shot": "镜头缓慢推近白发男人的侧脸，他嘴唇动了一下，说得很轻，眼睛没有离开屏幕",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "陆怀远 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的轨道线",
+              "focus": "锁定他的嘴唇",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                13,
+                13
+              ],
+              "seconds": 3.11,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远抬眼看向镜头方向，一字一字说完，手扶着台边",
+              "shot": "镜头固定，白发男人抬起眼，一字一字说完，一只手扶着台边",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "画外",
+              "focus": "锁定他抬起的眼睛",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                14,
+                15
+              ],
+              "seconds": 3.2,
+              "size": "medium",
+              "camera": "Pan Right",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远转身朝工位区抬手，远处的测控调度抬起头",
+              "shot": "镜头缓慢向右摇，白发男人转身抬手朝工位区示意，远处工位上一个戴耳机的年轻人抬起头",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远转向工位区 + 平视",
+              "composition": "三分法",
+              "eyeline": "工位区的年轻人",
+              "focus": "锁定抬起的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                16,
+                16
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "全景，测控调度端着杯子快步穿过空旷的工位区走向画面左侧的指挥台",
+              "shot": "镜头固定，戴耳机的年轻值班员端着一只杯子从工位区快步走来，杯子里的水晃出一点，走到指挥台前停下",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "值班员 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "指挥台方向",
+              "focus": "锁定他手里的杯子",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                17,
+                17
+              ],
+              "seconds": 3.11,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远站在指挥台前说话，测控调度站在他对面，手里的杯子停在半空",
+              "shot": "镜头缓慢推近两人，站位一左一右，白发男人开口，对面的年轻人手里的杯子停在半空",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人 + 平视 30°",
+              "composition": "对称",
+              "eyeline": "对方面部",
+              "focus": "锁定停在半空的杯子",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.20-second mark of the target video; Picture 3 (from Shot 3) aligns with the 5.30-second mark of the target video; Picture 4 (from Shot 4) aligns with the 8.50-second mark of the target video; Picture 5 (from Shot 5) aligns with the 11.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in on the white-haired man's profile lit by the screen as he speaks very quietly without lifting his eyes from it: <d>[Chinese] 指挥权，一个字不提。</d>\n[Shot 2] At 00:02.200, the camera cuts to <Picture 2>: a static shot, close, as he lifts his eyes and finishes the sentence word by word, one hand on the console edge: <d>[Chinese] 但这个名字，现在值十七分钟。</d>\n[Shot 3] At 00:05.300, the camera cuts to <Picture 3>: a pan right as he turns and lifts a hand toward the duty area, where a young supervisor in a headset raises his head: <d>[Chinese] 调度。</d>\n[Shot 4] At 00:08.500, the camera cuts to <Picture 4>: a static shot, framed wide, as the young supervisor in a headset walks quickly across the empty duty area carrying a cup, the water shaking slightly, and stops at the console.\n[Shot 5] At 00:11.000, the camera cuts to <Picture 5>: a slow push in on the two men facing each other; the older man speaks, and the younger man's cup stops halfway up to his mouth: <d>[Chinese] 核心组名单，把沈星河加回去。</d>\n\noverall_soundscape: Footsteps across the echoing hall, water sloshing in a cup, a tablet being swiped, distant equipment humming.\n\nnon_diegetic_music: Low strings held, with a very faint pulse underneath.",
+          "blocking": "陆怀远在画面左侧的指挥台后，大屏在他左后方；工位区在画面右侧十步处，值班人员从那里走过来；同框始终不超过三人。",
+          "soundscape": "大厅回声里的脚步，杯子里的水晃动，平板被划动的轻响，远处设备的低频嗡嗡声",
+          "music": "低音弦乐保持，加入极轻的脉冲"
+        },
+        {
+          "id": "E04-08",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                18,
+                19
+              ],
+              "seconds": 3.4,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，测控调度反问了一句，低头在平板上划了两下，抬头看向对面的陆怀远",
+              "shot": "镜头固定，年轻值班员反问了一句，低头在平板上划了两下，抬起头看向对面",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "值班员 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "陆怀远的面部",
+              "focus": "锁定他的手指与平板",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                20,
+                21
+              ],
+              "seconds": 3.31,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，测控调度报出走廊里的情况，陆怀远只回了三个字，两人的脸一左一右",
+              "shot": "镜头缓慢推近两人，年轻人报了一句，白发男人只回了三个字，中间隔着一张指挥台",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人 + 平视 20°",
+              "composition": "对称",
+              "eyeline": "对方面部",
+              "focus": "锁定两人之间的台面",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                22,
+                23
+              ],
+              "seconds": 4.1,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远抬手打断，把值班表合上压在指挥台的一角",
+              "shot": "镜头固定，白发男人抬手打断，把值班表合上，压在指挥台的一角，对面的年轻人问了一句",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "对方",
+              "focus": "锁定他压住纸的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                24,
+                24
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Pull Out",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远没有回答，背对镜头看向大屏幕，值班员站在他右侧",
+              "shot": "镜头缓慢拉远，白发男人没有回答，转身看向大屏幕，背对镜头，值班员站在他右侧没有动",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "大屏幕",
+              "focus": "锁定转身的背影",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.40-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.70-second mark of the target video; Picture 4 (from Shot 4) aligns with the 10.80-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as the young supervisor repeats the order, then swipes twice on a tablet and lifts his head: <d>[Chinese] 加回去？</d>\n[Shot 2] At 00:03.400, the camera cuts to <Picture 2>: a slow push in across the console between them; the younger man reports the situation and the older man answers in only three words: <d>[Chinese] 他现在还在走廊里坐着。</d> <d>[Chinese] 我知道。</d>\n[Shot 3] At 00:06.700, the camera cuts to <Picture 3>: a static shot, close, as he cuts the younger man off with a raised hand and closes the roster, weighting it down on the console corner; the younger man asks: <d>[Chinese] 那指挥权签谁？</d>\n[Shot 4] At 00:10.800, the camera cuts to <Picture 4>: a slow pull out as he gives no answer and turns his back to face the giant screen, the younger supervisor standing still at his right.\n\noverall_soundscape: Two soft swipes on a tablet, paper being closed, low air-conditioning hum, a brief silence between the two men.\n\nnon_diegetic_music: Low strings nearly stop, leaving one thin held line.",
+          "blocking": "陆怀远在画面左侧、指挥台后；测控调度站在他右侧约两步，平板在手里；大屏在两人身后，把两人的轮廓压成半影。",
+          "soundscape": "平板被划动的两下轻响，纸张被合上的声音，空调低频，两人之间短暂的沉默",
+          "music": "低音弦乐几乎停住，只留一根极细的线"
+        },
+        {
+          "id": "E04-09",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                25,
+                26
+              ],
+              "seconds": 4.1,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，大屏幕右下角亮起一行红色倒计时数字，红光扫到画面边缘的一张脸上",
+              "shot": "镜头缓慢推近屏幕右下角，一行红色倒计时数字亮起，红光扫到画面边缘的一张脸上；他轻声说了一句",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕与侧脸 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的倒计时",
+              "focus": "锁定红色数字与被照亮的侧脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                27,
+                28
+              ],
+              "seconds": 5,
+              "size": "extreme-wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "大远景，深夜大厅的灯一排排熄灭，只剩大屏上那行红字亮着，一个人影走进侧门的暗处",
+              "shot": "镜头缓慢拉远，白发男人的手按下指挥台的开关，一排排值班灯依次熄灭，他的身影走进侧门的暗处，最后只剩屏幕上一行红字亮着",
+              "lens": "24mm 广角，大景深",
+              "cameraPosition": "大厅 + 高位俯视 25°",
+              "composition": "对称",
+              "eyeline": "屏幕上的红字",
+              "focus": "锁定唯一的红光",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.10-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in on the lower right of the giant screen where a line of red characters reads \"T-29:00\", red glow sweeping across a face at the edge of frame; he says very softly: <d>[Chinese] 二十九个小时。</d>\n[Shot 2] At 00:04.100, the camera cuts to <Picture 2>: a slow pull out as his hand switches off the console, duty lights going out row by row, his figure walking into the shadow of a side door, leaving only one line of red digits burning on the screen.\n\noverall_soundscape: Almost no sound in the hall but the air-conditioning, one switch being pressed, then a run of tube lights clicking off in sequence.\n\nnon_diegetic_music: Low strings close on one very soft long note.",
+          "blocking": "陆怀远在画面中央偏左，指挥台在他身前；大屏在他正前方约十步，屏幕右下角的倒计时落在画面右上；测控调度在画面右侧边缘，半身入画。",
+          "soundscape": "大厅里几乎无声，只有空调低频，按键被按下的轻响，随后是灯管依次断电的咔声",
+          "music": "低音弦乐收在一记很轻的长音上"
+        }
+      ],
+      "seconds": 118.28
+    },
+    {
+      "ep": 5,
+      "segments": [
+        {
+          "id": "E05-01",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，白天的应急会议室长桌两侧坐满人，沈星河从门口走进来，一手按着外套内侧，走向最靠门的空位",
+              "shot": "镜头从门口一侧跟拍一名穿深色夹克的年轻工程师快步走进会议室，他一只手按在外套内侧，沿长桌走到最靠门的椅子前停下，拉开椅子坐下",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "年轻工程师 + 侧后方跟随",
+              "composition": "对角线",
+              "eyeline": "长桌尽头的空位",
+              "focus": "锁定他按在外套上的手",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "中景，沈星河坐在桌边把手稿从外套里抽出来压在膝盖上，右前方韩铎站在投影幕前握着遥控笔",
+              "shot": "镜头缓慢推近，年轻工程师从外套里抽出一叠纸压在膝盖上；画面右前方，一个穿深色西装的男人站在投影幕前，手里握着遥控笔",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "膝盖上的手稿",
+              "focus": "锁定抽出手稿的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                5
+              ],
+              "seconds": 2.01,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎握着遥控笔，嘴角挂着一点商务式的笑",
+              "shot": "镜头固定，西装男人的脸占满画面，嘴角挂着一点笑，握着遥控笔的手垂在身侧",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "长桌方向",
+              "focus": "锁定他的嘴角",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a tracking shot follows a lean young engineer in a dark jacket hurrying into a meeting room, one hand pressed to the inside of his jacket, walking along the long table to the chair nearest the door, pulling it out and sitting down.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a slow push in as the young engineer draws a stack of creased papers from inside his jacket and lays them on his knees, while in the right foreground a man in a tailored dark suit stands at the projection screen holding a remote.\n[Shot 3] At 00:10.000, the camera cuts to <Picture 3>: a static shot, close, of the suited man's face filling the frame, a faint businesslike smile at the corner of his mouth, the remote hanging at his side; he speaks in a cool, even voice: <d>[Chinese] 我的建议只有一句。</d>\n\noverall_soundscape: Chairs scraping in a meeting room, fabric rustling as a jacket is pressed shut, projector whine, air from the vents.\n\nnon_diegetic_music: A sparse low pulse at a very slow tempo.",
+          "blocking": "会议室长桌横贯画面：沈星河从左侧门进入，沿桌边走到最近门的椅子（画面左下）；韩铎站在右前方投影幕旁，两人相距约六步；长桌两侧坐着七八个人。",
+          "soundscape": "会议室里椅子挪动的摩擦声，外套布料被压住的窸窣声，投影仪的低鸣，空调出风",
+          "music": "稀疏的低音脉冲，速度很慢"
+        },
+        {
+          "id": "E05-02",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                6,
+                6
+              ],
+              "seconds": 3.11,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，韩铎站在投影幕前扫视长桌两侧，身后屏幕还没亮起",
+              "shot": "镜头固定，西装男人站在投影幕前，视线从左到右扫过长桌，两侧坐着的人一动不动",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "韩铎 + 平视正面",
+              "composition": "对称",
+              "eyeline": "长桌两侧",
+              "focus": "锁定他扫视的目光",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 4.5,
+              "size": "medium",
+              "camera": "Pull Out",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，韩铎按下遥控笔，身后屏幕跳出两行数字，屏幕光落在他侧脸上",
+              "shot": "镜头缓慢拉远，西装男人按下遥控笔，身后的屏幕上跳出两行数字，他的侧脸被屏幕照亮",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "韩铎与大屏 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "长桌方向",
+              "focus": "锁定屏幕上的数字与他侧脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                9
+              ],
+              "seconds": 2.41,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎的脸上笑意没有减，眼睛眯了一下",
+              "shot": "镜头缓慢推近，西装男人的脸，笑意没有减，眼睛眯了一下",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "长桌方向",
+              "focus": "锁定他眯起的眼睛",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.10-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.60-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as the suited man sweeps his gaze from left to right along the long table; no one on either side moves: <d>[Chinese] 放弃空间站，保商业发射订单。</d>\n[Shot 2] At 00:03.100, the camera cuts to <Picture 2>: a slow pull out as he presses the remote and two rows of figures appear on the screen behind him, its light on the side of his face: <d>[Chinese] 四个人，换几百亿。</d>\n[Shot 3] At 00:07.600, the camera cuts to <Picture 3>: a slow push in on the suited man's face, the smile unchanged, his eyes narrowing slightly: <d>[Chinese] 这笔账，谁都算得过来。</d>\n\noverall_soundscape: The click of a remote, the soft change of a projected image, silence as nobody at the table answers, pages turning somewhere.\n\nnon_diegetic_music: The low pulse slows, leaving gaps.",
+          "blocking": "韩铎在画面右侧的投影幕前，正对长桌；长桌从画面左下向纵深延伸，两侧各坐三四个人；屏幕在他身后，两者相距约一步。",
+          "soundscape": "遥控笔的按键声，投影幕上画面切换的轻响，会议室里没人接话的沉默，有人翻动本子的声音",
+          "music": "低音脉冲放慢，留出断口"
+        },
+        {
+          "id": "E05-03",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                10,
+                11
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Pan Left",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "中景，长桌两侧的人低头翻本子，画面左下沈星河的手指把手稿边缘捏紧，纸边皱起",
+              "shot": "镜头缓慢向左摇过整条长桌，两侧的人低头翻本子，没人抬头，最后停在末端一名年轻工程师身上，他的手指把手稿边缘捏紧，纸边皱起",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "长桌与末端 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "桌上的本子与手稿",
+              "focus": "锁定被捏紧的纸边",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.21,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎说话时下颌绷紧，笑意压了下去",
+              "shot": "镜头固定，西装男人的下颌绷紧，说话时语气压下来",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "长桌末端",
+              "focus": "锁定他绷紧的下颌",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                13,
+                13
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "全景，长桌上一个人侧身咳了一下，周围几个人把头低得更低，会议室安静下来",
+              "shot": "镜头固定，一个人侧过身咳了一下，周围几个人把头低得更低，会议室里安静下来",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "长桌 + 侧面平视",
+              "composition": "三分法",
+              "eyeline": "桌面",
+              "focus": "锁定低下的头",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a pan left across the long table where people lower their heads to their notebooks, no one speaking, settling on the young engineer at the end, his fingers tightening on the edge of the papers and creasing them.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a static shot, close, of the suited man, jaw tightening as his tone drops: <d>[Chinese] 这不是逞英雄的时候。</d>\n[Shot 3] At 00:07.200, the camera cuts to <Picture 3>: a static shot, wide, as someone turns aside to cough once, and the people around him lower their heads further; the room goes quiet.\n\noverall_soundscape: Notebooks rustling, a chair shifting, one low cough, then the room going quieter still.\n\nnon_diegetic_music: The low pulse stops, leaving only a very light bed.",
+          "blocking": "长桌从左下斜向纵深：沈星河坐在画面左下角、长桌末端，手稿在膝盖上；韩铎在画面右侧；两侧坐者多低头。",
+          "soundscape": "本子被翻动的沙沙声，椅子轻微的响动，一个人低声咳了一下，随后会议室里更安静",
+          "music": "低音脉冲停住，只剩极轻的底噪"
+        },
+        {
+          "id": "E05-04",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                14,
+                15
+              ],
+              "seconds": 3.4,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，沈星河从桌边站起来，一只手还压在手稿上，椅子在他身后歪着",
+              "shot": "镜头缓慢推近，年轻工程师从椅子里站起来，椅子腿在地板上划出一声，他站定，开口",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "沈星河 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "长桌另一端",
+              "focus": "锁定他站起来的身形",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                16,
+                17
+              ],
+              "seconds": 3.8,
+              "size": "medium",
+              "camera": "Pan Right",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，长桌两侧的人一起转头看向画面左下的沈星河，右前方韩铎笑着开口",
+              "shot": "镜头缓慢向右摇，长桌两侧的人一起转头看向门口方向，右前方的西装男人笑着开口",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "长桌 + 侧面平视",
+              "composition": "对角线",
+              "eyeline": "沈星河",
+              "focus": "锁定众人转过的脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                18,
+                18
+              ],
+              "seconds": 2.41,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，沈星河直视前方说话，眼神很直",
+              "shot": "镜头固定，年轻工程师的脸，目光直视前方，说得很直接",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "沈星河 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "韩铎的面部",
+              "focus": "锁定他直视的眼睛",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.40-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in as the young engineer pushes up out of his chair, its legs scraping the floor, and stands: <d>[Chinese] 等一下。</d>\n[Shot 2] At 00:03.400, the camera cuts to <Picture 2>: a pan right as everyone at the table turns toward the door side, and the suited man at the screen speaks with a smile: <d>[Chinese] 沈工有话说？</d>\n[Shot 3] At 00:07.200, the camera cuts to <Picture 3>: a static shot, close, of the young engineer's face, eyes level and direct: <d>[Chinese] 你那个账，少算了一项。</d>\n\noverall_soundscape: A chair leg scraping the floor, other chairs shifting in response, then the silence of a whole room turning to look.\n\nnon_diegetic_music: The low pulse returns, one short hit.",
+          "blocking": "沈星河在画面左下、长桌末端站起来，椅子在他身后；韩铎在画面右侧投影幕前，两人隔整条长桌，相距约八步。",
+          "soundscape": "椅子腿在地板上划出的一声，会议室里椅子被带动的轻响，随后是一屋子人同时转头的安静",
+          "music": "低音脉冲重新起，短促一下"
+        },
+        {
+          "id": "E05-05",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                19,
+                19
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "特写，手稿被摊在长桌上，翻到边角磨毛的一页，一只手压住纸角",
+              "shot": "镜头缓慢推近桌面，一叠手稿被摊开，一只手翻到边缘磨毛的那一页，指腹压住纸角",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "手稿 + 俯视 40°",
+              "composition": "三分法",
+              "eyeline": "手稿页面",
+              "focus": "锁定磨毛的纸边",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                20,
+                20
+              ],
+              "seconds": 3.61,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "中景，沈星河一只手按在手稿页上抬头说话",
+              "shot": "镜头固定，年轻工程师一只手按在摊开的纸页上，抬头说话",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "沈星河 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "长桌另一端",
+              "focus": "锁定他按纸的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                21,
+                22
+              ],
+              "seconds": 4.91,
+              "size": "close",
+              "camera": "Pan Right",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎低头看着桌上那页纸，笑意收了",
+              "shot": "镜头缓慢向右摇，西装男人低头看着那页纸，脸上的笑收了，说得很轻",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 侧前方俯视 15°",
+              "composition": "三分法",
+              "eyeline": "桌上那页纸",
+              "focus": "锁定他收了笑的脸",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.10-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in on the tabletop as a stack of handwritten papers is spread open and a hand turns to a page with worn, frayed edges, a thumb holding the corner down.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a static shot, medium close, as the young engineer speaks with one hand flat on the open page: <d>[Chinese] 沈砚秋，三十年前写过一页泄压法。</d>\n[Shot 3] At 00:06.100, the camera cuts to <Picture 3>: a pan right that lands on the suited man looking down at the page, the smile gone from his face as he speaks lightly: <d>[Chinese] 一个没上过天的人写的纸。</d> <d>[Chinese] 拿到应急会上来推演？</d>\n\noverall_soundscape: Papers spreading open, a thumb pressing a page corner, one stifled laugh somewhere along the table.\n\nnon_diegetic_music: The low pulse recedes, leaving one thin string.",
+          "blocking": "手稿摊在长桌末端（画面左下），沈星河一手按纸站着；韩铎仍在画面右侧投影幕前，低头能看见那页纸，两人相距约八步。",
+          "soundscape": "纸页被摊开的沙沙声，指腹压住纸角的轻响，会议室里有人压着嗓子笑了一下",
+          "music": "低音脉冲后撤，留一条细弦"
+        },
+        {
+          "id": "E05-06",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                23,
+                23
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [],
+              "props": [],
+              "frame": "中景，长桌边一个人低头笑了一下，旁边两个人抿着嘴",
+              "shot": "镜头固定，桌边有人低下头笑了一下，旁边两个人跟着抿起嘴",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "桌边几人 + 侧面平视",
+              "composition": "三分法",
+              "eyeline": "桌面",
+              "focus": "锁定低头笑的人",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                24,
+                24
+              ],
+              "seconds": 2.71,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "特写，沈星河不看任何人，目光落在纸页上，脸很平",
+              "shot": "镜头缓慢推近，年轻工程师没有看任何人，目光落在纸页上，说得很平",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "沈星河 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "纸页",
+              "focus": "锁定他落在纸上的目光",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                26
+              ],
+              "seconds": 3.8,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "中景，沈星河把纸页推到终端旁，拉椅坐下，双手落到键盘上",
+              "shot": "镜头固定，年轻工程师把纸页推到终端旁，拉开椅子坐下，双手落到键盘上，头也不抬",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "沈星河与终端 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "键盘",
+              "focus": "锁定落在键盘上的双手",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 5.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as someone at the table ducks his head and laughs once, two others beside him pressing their lips together.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a slow push in on the young engineer, his eyes fixed on the page rather than on anyone around him: <d>[Chinese] 纸上写的是数，数不认人。</d>\n[Shot 3] At 00:05.200, the camera cuts to <Picture 3>: a static shot, medium, as he pushes the page to the side of a terminal, sits down and puts both hands on the keyboard without lifting his head: <d>[Chinese] 给我三分钟。</d>\n\noverall_soundscape: Stifled laughter, a chair shifting, a palm pressing paper flat, then a keyboard being touched.\n\nnon_diegetic_music: Almost silent, one very low held note.",
+          "blocking": "沈星河站在长桌末端（画面左下），纸在手边；韩铎在画面右侧；两侧坐者仍在原位，只有一两个人抬头。",
+          "soundscape": "压着的笑声，椅子轻微挪动，纸页被手掌压住的轻响，随后是键盘被碰到的声音",
+          "music": "几乎无声，只有一条极低的长音"
+        },
+        {
+          "id": "E05-07",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                27,
+                28
+              ],
+              "seconds": 4.7,
+              "size": "medium",
+              "camera": "Pan Right",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，长桌两侧有人抬腕看表、低声说话，韩铎抱着胳膊站在右侧",
+              "shot": "镜头缓慢向右摇，长桌两侧有人抬手看表，低声交头接耳，西装男人抱着胳膊站着",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "长桌与右侧 + 侧面平视",
+              "composition": "对角线",
+              "eyeline": "终端方向",
+              "focus": "锁定抱着的胳膊",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                29,
+                30
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，终端屏幕跳出一片红色警告，测控调度站在旁边低头看屏",
+              "shot": "镜头固定，屏幕上一片红色警告亮起，戴耳机的年轻值班员低头看着屏幕，念出上面的位置",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕与调度 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的警告",
+              "focus": "锁定红色警告",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                31,
+                32
+              ],
+              "seconds": 4.1,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [
+                "P01"
+              ],
+              "frame": "特写，沈星河的手快速删掉一行重新敲进去，下颌绷紧，纸页在他手边",
+              "shot": "镜头缓慢推近键盘上的手，删掉一行，重新敲进去，手指越来越快；他咬着后槽牙说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "双手与键盘 + 俯视 40°",
+              "composition": "对角线",
+              "eyeline": "屏幕",
+              "focus": "锁定飞快落下的手指",
+              "stability": "slight-shake"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.70-second mark of the target video; Picture 3 (from Shot 3) aligns with the 9.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a pan right along the table where people check their watches and murmur to each other, the suited man standing with his arms folded: <d>[Chinese] 三分钟，够烧一壶水。</d>\n[Shot 2] At 00:04.700, the camera cuts to <Picture 2>: a static shot, close, as red warnings fill the terminal screen and a young supervisor in a headset reads off the position without expression: <d>[Chinese] 参数报错，第三行。</d>\n[Shot 3] At 00:09.200, the camera cuts to <Picture 3>: a slow push in on the hand at the keyboard, one line deleted and retyped, the fingers speeding up; he speaks through clenched teeth: <d>[Chinese] 再给我九十秒。</d>\n\noverall_soundscape: A sleeve sliding as someone checks a watch, fragments of murmured conversation, fast keyboard strikes, a short error chirp from the terminal.\n\nnon_diegetic_music: A muted pulse, slightly quicker.",
+          "blocking": "长桌横贯画面，两侧坐者在中景；韩铎在画面右侧抱臂站着；终端在画面左下，沈星河坐其前，屏幕朝向他。",
+          "soundscape": "有人抬腕看表的衣料声，低声交头接耳的片段，键盘被快速敲击，终端发出报错的短促提示音",
+          "music": "低声压着的脉冲加快一点"
+        },
+        {
+          "id": "E05-08",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                33,
+                34
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "全景，投影幕上一条绿线慢慢拉直，长桌两侧的人一个个抬头盯着屏幕",
+              "shot": "镜头缓慢拉远，屏幕上的数字重新滚动，一条绿线慢慢拉直，长桌两侧的人一个个抬起头",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "会议室 + 侧后方平视",
+              "composition": "对称",
+              "eyeline": "投影幕",
+              "focus": "锁定拉直的绿线",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                35,
+                36
+              ],
+              "seconds": 3.2,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，屏幕跳出一行绿字，绿光映在沈星河脸上",
+              "shot": "镜头固定，屏幕上跳出一行绿字，绿光映到画面边缘的一张脸上；他声音有点抖",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕与侧脸 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的绿字",
+              "focus": "锁定被绿光照亮的脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                37,
+                37
+              ],
+              "seconds": 3.31,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，沈星河从屏幕前抬起头，看向长桌对面",
+              "shot": "镜头缓慢推近，年轻工程师从屏幕前抬起头，看向长桌对面",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "沈星河 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "长桌对面",
+              "focus": "锁定他抬起头的脸",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow pull out as the figures on screen scroll again and a green line slowly straightens, heads lifting along the table one by one.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a static shot, close, as a line of green characters appears on screen, green light falling across a face at the edge of frame; he speaks with a slight tremor: <d>[Chinese] 通了。</d>\n[Shot 3] At 00:08.200, the camera cuts to <Picture 3>: a slow push in as the young engineer lifts his head from the screen and looks across the table: <d>[Chinese] 四个小时，够他们撑过二次风暴。</d>\n\noverall_soundscape: Typing stops, terminal fans whir, a confirmation tone from the screen, a room holding its breath.\n\nnon_diegetic_music: The pulse resolves on one short high note.",
+          "blocking": "投影幕占据画面上半部，绿线在其上；沈星河坐在画面左下的终端前，面朝屏幕；长桌两侧的人抬头看向同一个方向。",
+          "soundscape": "键盘声停下，终端风扇的低鸣，屏幕上提示音响起，会议室里一片屏住的呼吸",
+          "music": "脉冲收在一声短促的高音上"
+        },
+        {
+          "id": "E05-09",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                38,
+                39
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，主位上的陆怀远站起来，抬手拍了两下，长桌两侧安静着",
+              "shot": "镜头固定，长桌两侧安静下来，主位上一个白发男人站起来，抬起手拍了两下",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远 + 侧面平视",
+              "composition": "三分法",
+              "eyeline": "长桌末端",
+              "focus": "锁定相击的双手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                40,
+                40
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [],
+              "props": [],
+              "frame": "全景，掌声从长桌尽头响起来，一排人跟着站起来鼓掌",
+              "shot": "镜头缓慢拉远，掌声从长桌尽头响起来，一排人跟着站起来，手掌合在一起",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "长桌 + 高位俯视 20°",
+              "composition": "对角线",
+              "eyeline": "长桌两侧",
+              "focus": "锁定起身鼓掌的一排人",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                41,
+                42
+              ],
+              "seconds": 3.61,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎站着没有鼓掌，脸上的笑没了，语速很慢",
+              "shot": "镜头缓慢推近西装男人的脸，他没有跟着鼓掌，脸上的笑没有了，开口时语速很慢",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "沈星河",
+              "focus": "锁定他没有表情的脸",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as the table falls silent and a white-haired man rises from the head seat and claps twice.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a slow pull out as applause starts at the far end of the table and spreads, people rising to their feet, hands coming together.\n[Shot 3] At 00:07.500, the camera cuts to <Picture 3>: a slow push in on the suited man who alone is not applauding, the smile gone; he speaks slowly: <d>[Chinese] 沈工。</d> <d>[Chinese] 这份推演，原始数据源在哪。</d>\n\noverall_soundscape: Two full seconds of silence, two palms meeting, then applause spreading from the far end of the table, chairs shifting.\n\nnon_diegetic_music: Low strings lift, still restrained.",
+          "blocking": "长桌横贯画面，主位在画面右上；陆怀远从那站起，沈星河在左下终端前站着；两人隔整条长桌，相距约十步。",
+          "soundscape": "会议室里两秒的完全安静，两下手掌相击，随后掌声从长桌尽头连成一片，椅子被带动的声响",
+          "music": "低音弦乐抬起，仍旧克制"
+        },
+        {
+          "id": "E05-10",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                43,
+                44
+              ],
+              "seconds": 4.3,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C03"
+              ],
+              "props": [],
+              "frame": "中景，韩铎把遥控笔收进西装口袋，眼睛盯着沈星河，沈星河迎着他的目光",
+              "shot": "镜头固定，西装男人把遥控笔收进西装口袋，视线没有离开；年轻工程师迎着他的目光回答",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "对方面部",
+              "focus": "锁定收进口袋的遥控笔",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                45,
+                46
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "全景，韩铎转身走向会议室门口，脚步在门口停住，背影占画面中央",
+              "shot": "镜头从背后跟随西装男人，他转身走向会议室门口，脚步在门口停住",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "韩铎 + 背后跟随",
+              "composition": "中心构图",
+              "eyeline": "门口",
+              "focus": "锁定他停住的背影",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                47,
+                47
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "props": [],
+              "frame": "特写，韩铎回头看向画面深处，脸上没有笑，眼睛很静",
+              "shot": "镜头固定，他回头看了一眼身后，脸上没有笑，眼睛很静",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "韩铎 + 侧后方平视",
+              "composition": "三分法",
+              "eyeline": "沈星河",
+              "focus": "锁定他转过来的眼睛",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.30-second mark of the target video; Picture 3 (from Shot 3) aligns with the 9.30-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium close, as the suited man pockets the remote without breaking his stare, and the young engineer answers while meeting his eyes: <d>[Chinese] 在我爷爷的纸上。</d>\n[Shot 2] At 00:04.300, the camera cuts to <Picture 2>: a tracking shot behind the suited man as he turns and walks to the door, his steps stopping on the threshold.\n[Shot 3] At 00:09.300, the camera cuts to <Picture 3>: a static shot, close, as he turns his head back over his shoulder, his face without a smile, eyes very still.\n\noverall_soundscape: Applause continuing behind, leather shoes on a hard floor, a door hinge turning, the applause thinning to a soft bed behind the door.\n\nnon_diegetic_music: The strings drop out, leaving only the tail of the applause.",
+          "blocking": "韩铎从画面右侧的投影幕前转身走向右侧门口，沈星河在画面左下；门口在画面右边缘，两人之间隔着长桌的长度。",
+          "soundscape": "掌声在背景里持续，皮鞋踩在地板上的声音，门轴转动，掌声被门隔成一层薄薄的底噪",
+          "music": "低音弦乐抽掉，只剩掌声的余响"
+        }
+      ],
+      "seconds": 109.1
+    },
+    {
+      "ep": 6,
+      "segments": [
+        {
+          "id": "E06-01",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "全景，天工站舱内警报灯闪着红光，苏晴穿舱内飞行服扶着舱壁向舱内深处挪，转头回望",
+              "shot": "镜头从背后跟拍一名穿飞行服的女人沿舱壁向前挪，一只手扶着壁板，走到一半停下来，回头看了一眼身后",
+              "lens": "35mm 广角，中景深",
+              "cameraPosition": "苏晴 + 背后跟随",
+              "composition": "对角线",
+              "eyeline": "舱内深处",
+              "focus": "锁定她扶墙的手",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 3.2,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "中景，后舱座椅上一条安全带扣着垂下来，椅子上没有人，苏晴站在画面右侧看着这张空椅",
+              "shot": "镜头缓慢推近一张空着的座椅，安全带扣在椅背上垂着，一个女人站在画面右侧看着它；她开口，声音被杂音切碎",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "空椅与苏晴 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "那张空椅",
+              "focus": "锁定扣着的安全带",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                6
+              ],
+              "seconds": 4.3,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "特写，苏晴抬手拍了一下胸前的通讯器，另一只手按住耳边的耳机，一字一顿说话",
+              "shot": "镜头固定，女人抬手在胸前的通讯器上拍了一下，另一只手按住耳边的耳机，一字一顿地说话",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "苏晴 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "前方",
+              "focus": "锁定她按耳机的指节",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a tracking shot follows a woman in a flight suit moving along the module wall, one hand on the panel, until she stops halfway and looks back over her shoulder.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a slow push in on an empty seat, a safety belt buckled across it and hanging slack, a woman standing at the right edge of frame looking at it; she speaks, her voice chopped by static: <d>[Chinese] 地面。</d>\n[Shot 3] At 00:08.200, the camera cuts to <Picture 3>: a static shot, close, as she taps the comm unit on her chest and presses the earpiece with her other hand, speaking word by word: <d>[Chinese] 天工站呼叫地面。</d>\n\noverall_soundscape: A low intermittent alarm tone, air moving through the module vents, a palm sliding along the wall panel, a comm unit tapped once, then static.\n\nnon_diegetic_music: A very low sustained tone, barely above silence.",
+          "blocking": "舱内狭长：苏晴从画面右侧沿舱壁向纵深挪动，后舱座椅区在画面左侧，两者相距约四步；警报灯在舱顶横梁上，红光每秒扫过一次舱壁。",
+          "soundscape": "警报的低频间歇鸣响，舱内通风机的气流声，手掌扶在舱壁上的摩擦声，通讯器被拍击的轻响与电流杂音",
+          "music": "极低的持续音，几乎贴着寂静"
+        },
+        {
+          "id": "E06-02",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                7,
+                7
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "特写，苏晴的手指把通讯键按到底，另一只手撑在舱壁上，手臂绷着",
+              "shot": "镜头缓慢推近一只手指把通讯键按到底，另一只手撑在壁板上，手臂绷着",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "手与通讯键 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "按下的按键",
+              "focus": "锁定按到底的指尖",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                8,
+                8
+              ],
+              "seconds": 2.91,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "中景，苏晴把耳机贴得更紧，脸上的表情平稳",
+              "shot": "镜头固定，女人把耳机贴得更紧，脸上很平稳",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "苏晴 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "前方",
+              "focus": "锁定她贴紧耳机的侧脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 3.4,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "全景，舱顶的灯闪了两下稳住，苏晴站在舱壁旁，舱段尽头暗着",
+              "shot": "镜头固定，舱顶的灯闪了两下，稳住，走廊尽头暗着；女人站在壁板旁，嘴唇动了动",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "舱内与苏晴 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "舱段尽头",
+              "focus": "锁定闪动的舱顶灯",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                11
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "特写，苏晴把额头贴在舱壁上，肩膀起伏一次",
+              "shot": "镜头缓慢推近，女人把额头贴在壁板上，肩膀起伏一次，喘了一口气",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "苏晴 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "闭眼",
+              "focus": "锁定贴住舱壁的额头",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 5.40-second mark of the target video; Picture 4 (from Shot 4) aligns with the 8.80-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in on a finger pressing the transmit key all the way down, her other hand braced against the wall, arm taut.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a static shot, medium close, as she presses the earpiece closer, her face composed: <d>[Chinese] 第一次天地通话，请求回话。</d>\n[Shot 3] At 00:05.400, the camera cuts to <Picture 3>: a static shot, wide, as the ceiling lights flicker twice and hold, the far end of the module dark; the woman at the wall moves her lips: <d>[Chinese] 舱里……</d>\n[Shot 4] At 00:08.800, the camera cuts to <Picture 4>: a slow push in as she presses her forehead to the panel, her shoulders rising once as she breathes.\n\noverall_soundscape: The intermittent low alarm, plastic flexing under a pressed key, static in the earpiece, constant airflow through the module.\n\nnon_diegetic_music: The sustained tone drops away, leaving only a slight bed.",
+          "blocking": "苏晴在画面中央偏右、面朝左侧的仪表板；身后是舱段纵深，尽头暗着；通讯面板在她左前方约一臂，警报灯在头顶。",
+          "soundscape": "警报的低频间歇鸣响，手指压住按键的塑料变形声，耳机里的电流杂音，舱内通风的持续气流声",
+          "music": "持续音降下去，只留一点底"
+        },
+        {
+          "id": "E06-03",
+          "sceneIndex": 1,
+          "cuts": [
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.71,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "特写，苏晴抬起头对着通讯器说话，警报灯的红光扫过她的脸",
+              "shot": "镜头固定，女人把头从壁板上抬起来，对着通讯器说话，红光扫过她的脸",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "苏晴 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "通讯器",
+              "focus": "锁定被红光扫过的脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                13,
+                14
+              ],
+              "seconds": 3.6,
+              "size": "medium",
+              "camera": "Pan Left",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "中景，后舱深处一个储物袋轻轻晃动，苏晴转头看向那个方向",
+              "shot": "镜头缓慢向左摇向后舱深处，一个储物袋轻轻晃了一下，女人转头看向那个方向",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "苏晴与后舱 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "晃动的储物袋",
+              "focus": "锁定摆动的储物袋",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                15,
+                16
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "特写，通讯面板上的波形拉直成一条线，苏晴张着嘴，手从通讯键上滑下来",
+              "shot": "镜头缓慢推近通讯面板，波形拉直成一条线，杂音涌上来；女人的嘴张着，没说出话，手从按键上滑下去",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "通讯面板与苏晴 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "面板上的波形",
+              "focus": "锁定拉直的波形",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                17
+              ],
+              "seconds": 2.5,
+              "size": "wide",
+              "camera": "Static Shot",
+              "characters": [
+                "C05"
+              ],
+              "props": [],
+              "frame": "全景，苏晴站在舱内不动，警报灯还在一闪一闪，舱内空着",
+              "shot": "镜头固定，女人站在舱内不动，警报灯还在一闪一闪，画面里只剩电流声",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "舱内 + 侧前方平视",
+              "composition": "中心构图",
+              "eyeline": "前方",
+              "focus": "锁定站住不动的身影",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.70-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.30-second mark of the target video; Picture 4 (from Shot 4) aligns with the 11.30-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, close, as she lifts her head from the panel and speaks into the comm unit, red light sweeping across her face: <d>[Chinese] 你们听，舱里还有一个人。</d>\n[Shot 2] At 00:02.700, the camera cuts to <Picture 2>: a pan left toward the back of the module where a storage pouch swings slightly, and the woman turns her head toward it: <d>[Chinese] 谁在那儿。</d>\n[Shot 3] At 00:06.300, the camera cuts to <Picture 3>: a slow push in on the comm panel where the waveform flattens into a single line, static surging; her mouth opens without sound and her hand slides off the key.\n[Shot 4] At 00:11.300, the camera cuts to <Picture 4>: a static shot, wide, of the woman standing still in the module, the alarm light still flashing, nothing else moving.\n\noverall_soundscape: The intermittent low alarm, a storage pouch tapping the wall once, static swelling in the earpiece, then nothing but a continuous hiss.\n\nnon_diegetic_music: N/A",
+          "blocking": "苏晴背对后舱站在画面右侧，后舱储物架在她身后约四步、画面左侧纵深；通讯面板在她身前一臂，警报灯在舱顶。",
+          "soundscape": "警报的低频间歇鸣响，储物袋轻碰舱壁的一声，耳机里电流杂音骤然变大，随后只剩持续电流声"
+        },
+        {
+          "id": "E06-04",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Push In",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "全景，白天飞控大厅的通讯台前围着几个人没人说话，测控调度坐在台前把录音倒回去",
+              "shot": "镜头从大厅一侧缓慢推近通讯台，几个人围在台前站着，没人出声，一个戴耳机的值班员坐下把录音倒回去，又按下播放",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "通讯台与众人 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "通讯台",
+              "focus": "锁定按播放键的手",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                4
+              ],
+              "seconds": 3.6,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远站在通讯台后，侧耳听耳机里断续的声音，眉头压着",
+              "shot": "镜头固定，白发男人站在台后，侧耳听着耳机里断续的声音，声音压得很低",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "通讯台方向",
+              "focus": "锁定他侧耳的姿态",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                5,
+                5
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，测控调度的手把音量旋钮推到最右停住",
+              "shot": "镜头缓慢推近一只手把音量旋钮推到最右，停住",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "手与旋钮 + 俯视 35°",
+              "composition": "中心构图",
+              "eyeline": "旋钮",
+              "focus": "锁定推到顶的旋钮",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                6,
+                6
+              ],
+              "seconds": 3.61,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，测控调度盯着屏幕，一字一字念出确认的话",
+              "shot": "镜头固定，戴耳机的值班员盯着屏幕，一字一字念出来",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "调度 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "屏幕",
+              "focus": "锁定他念话时的嘴",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.60-second mark of the target video; Picture 4 (from Shot 4) aligns with the 11.10-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in toward a comm console in a daytime control hall where several people stand around in silence; a supervisor in a headset rewinds a recording and presses play again.\n[Shot 2] At 00:05.000, the camera cuts to <Picture 2>: a static shot, medium, as the white-haired man behind the console listens to the broken audio, and speaks very low: <d>[Chinese] 再放一遍。</d>\n[Shot 3] At 00:08.600, the camera cuts to <Picture 3>: a slow push in on a hand turning the volume knob to its maximum and holding it there.\n[Shot 4] At 00:11.100, the camera cuts to <Picture 4>: a static shot, close, of the supervisor staring at the screen as he reads it out word by word: <d>[Chinese] 确认，她说的是：舱里还有一个人。</d>\n\noverall_soundscape: A hall holding its breath, a recording cutting in and out with static, the friction of a volume knob turned to its stop.\n\nnon_diegetic_music: Low strings held underneath, barely moving.",
+          "blocking": "白天大厅：通讯台在画面左前方，测控调度坐在台前、背对镜头；陆怀远站在台后偏左；沈星河从画面右侧走近，与陆怀远相距约五步；几人围台形成半圈。",
+          "soundscape": "大厅里多人压低呼吸的静默，录音回放的断续人声与电流杂音，音量旋钮被推到顶的摩擦声",
+          "music": "低频弦乐压在底下，几乎不动"
+        },
+        {
+          "id": "E06-05",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 3.6,
+              "size": "medium",
+              "camera": "Pan Right",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，通讯台前几个人同时抬头，陆怀远开口反问",
+              "shot": "镜头缓慢摇过围着的几张脸，几个人同时抬头，白发男人反问",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "众人与陆怀远 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "通讯台",
+              "focus": "锁定抬起的几张脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                10
+              ],
+              "seconds": 3.2,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，测控调度立刻答话，画面右侧沈星河往前迈了一步又停住",
+              "shot": "镜头固定，值班员立刻答了一句，画面右侧一个年轻工程师往前迈出一步又停住",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "调度与沈星河 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "通讯台",
+              "focus": "锁定迈出又停住的脚",
+              "stability": "slight-shake"
+            },
+            {
+              "beats": [
+                11,
+                11
+              ],
+              "seconds": 3.11,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，沈星河站在通讯台边说话，声音发紧",
+              "shot": "镜头缓慢推近年轻工程师的脸，他开口时声音发紧",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "沈星河 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "陆怀远",
+              "focus": "锁定他绷紧的下颌",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                12,
+                12
+              ],
+              "seconds": 2.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，屏幕上一份名单被一行一行往下翻，光标停在某一行",
+              "shot": "镜头固定，屏幕上一份名单被一行一行往下翻，光标停在一行上",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "屏幕 + 俯视 25°",
+              "composition": "三分法",
+              "eyeline": "屏幕上的名单",
+              "focus": "锁定停住的光标",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.60-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.80-second mark of the target video; Picture 4 (from Shot 4) aligns with the 9.90-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a pan right across the faces around the console as several heads lift at once, and the white-haired man asks: <d>[Chinese] 乘组几个。</d>\n[Shot 2] At 00:03.600, the camera cuts to <Picture 2>: a static shot, medium, as the supervisor answers immediately, and at the right of frame a young engineer steps forward and stops: <d>[Chinese] 三个。</d>\n[Shot 3] At 00:06.800, the camera cuts to <Picture 3>: a slow push in on the young engineer's face as he speaks, his voice tight: <d>[Chinese] 舱里三个人，她说还有一个人。</d>\n[Shot 4] At 00:09.900, the camera cuts to <Picture 4>: a static shot, close, of a roster scrolling line by line on screen, the cursor landing on a row.\n\noverall_soundscape: Fabric shifting as several heads lift at once, the hall's low bed of noise, a screen being swiped.\n\nnon_diegetic_music: Low strings lifting half a step.",
+          "blocking": "通讯台半圈站着四五人：陆怀远在画面左侧台后，沈星河在画面右侧两步外，测控调度背对镜头坐在台前；屏幕上名单朝向他们。",
+          "soundscape": "几个人同时抬头时衣料的摩擦，大厅底噪，屏幕被划动的轻响",
+          "music": "低频弦乐轻轻抬起半格"
+        },
+        {
+          "id": "E06-06",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                13,
+                13
+              ],
+              "seconds": 3.11,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，测控调度的手指停在屏幕上一行名字上，他抬起头",
+              "shot": "镜头缓慢推近，戴耳机的值班员把手指停在屏幕的一行上，抬头",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "调度与屏幕 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的一行",
+              "focus": "锁定停在屏幕上的手指",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                14,
+                15
+              ],
+              "seconds": 4.1,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C01",
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "全景，通讯台前的几个人站着不动，没人回答，大厅里只剩通风的气流",
+              "shot": "镜头缓慢拉远，通讯台前的几个人站着不动，没人回答，只有风从通风口出来",
+              "lens": "35mm 广角，大景深",
+              "cameraPosition": "通讯台与众人 + 侧前方平视",
+              "composition": "对称",
+              "eyeline": "彼此",
+              "focus": "锁定静住的半圈人",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                16,
+                17
+              ],
+              "seconds": 3.8,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，沈星河追问，测控调度低头翻出一叠补录单，一页一页往下扫",
+              "shot": "镜头固定，年轻工程师追问一句，戴耳机的值班员低头翻出一叠补录单，一页一页往下扫",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "两人与补录单 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "手里的补录单",
+              "focus": "锁定翻动的纸页",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.10-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.20-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a slow push in as the supervisor's finger stops on one row of the roster and he lifts his head: <d>[Chinese] 三个人都在名单上，一个不多。</d>\n[Shot 2] At 00:03.100, the camera cuts to <Picture 2>: a slow pull out as nobody at the console answers, the people standing still, air moving from the vents: <d>[Chinese] 那第四个是谁。</d>\n[Shot 3] At 00:07.200, the camera cuts to <Picture 3>: a static shot, medium close, as the young engineer presses his question, and the supervisor pulls out a stack of supplementary manifests and scans page after page: <d>[Chinese] 补录名单呢。</d>\n\noverall_soundscape: One finger tapping glass, air from the hall vents, the silence of nobody answering.\n\nnon_diegetic_music: The strings stop on a half phrase.",
+          "blocking": "通讯台半圈：调度坐在台前背对镜头，屏幕在他身前；陆怀远在画面左侧站着，沈星河在画面右侧，两人相距约五步，隔着通讯台。",
+          "soundscape": "手指点在屏幕玻璃上的一声，大厅空调的气流，无人应答的静默",
+          "music": "弦乐停在半句上"
+        },
+        {
+          "id": "E06-07",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                18,
+                18
+              ],
+              "seconds": 3.81,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，测控调度摇头，手里的补录单停在半空",
+              "shot": "镜头固定，值班员摇了一下头，手里的纸停在半空",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "调度 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "陆怀远",
+              "focus": "锁定他摇头的动作",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 4.7,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远问话，测控调度把录音倒回报话那一段，屏幕上的波形被放大",
+              "shot": "镜头缓慢推近，白发男人问了一句，戴耳机的值班员把录音倒回报话那段，屏幕上的波形被放大",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "双人与屏幕 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "屏幕上的波形",
+              "focus": "锁定被放大的波形",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                21,
+                22
+              ],
+              "seconds": 3.81,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C08"
+              ],
+              "props": [],
+              "frame": "特写，测控调度抬起头先答一句，停了半拍又补一句",
+              "shot": "镜头固定，值班员抬起头，先答一句，停了半拍又补一句",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "调度 + 平视正面",
+              "composition": "三分法",
+              "eyeline": "陆怀远",
+              "focus": "锁定他抬起的脸",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.80-second mark of the target video; Picture 3 (from Shot 3) aligns with the 8.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, close, as the supervisor shakes his head once, the papers held still in his hand: <d>[Chinese] 三次补录，四个名字，一个都对不上。</d>\n[Shot 2] At 00:03.800, the camera cuts to <Picture 2>: a slow push in as the white-haired man asks, and the supervisor rewinds the recording to the transmission and enlarges the waveform on screen: <d>[Chinese] 那段话说的是编号吗。</d>\n[Shot 3] At 00:08.500, the camera cuts to <Picture 3>: a static shot, close, as the supervisor lifts his head and answers, then adds a second line after half a beat: <d>[Chinese] 报的是乘组编号。</d> <d>[Chinese] 用的是指令长的号。</d>\n\noverall_soundscape: Pages turning to the end, a short squeal as the recording is rewound, a run of keys on the console.\n\nnon_diegetic_music: Low strings resume, moving slowly.",
+          "blocking": "测控调度坐在画面中央偏左的通讯台前，屏幕正对他；陆怀远在他右侧一步站着；沈星河在画面右边缘，半身入画。",
+          "soundscape": "纸页被翻到尽头的声音，录音被倒回时的短促尖音，操作台上按键的连击声",
+          "music": "低频弦乐重新起，走得很慢"
+        },
+        {
+          "id": "E06-08",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                23,
+                23
+              ],
+              "seconds": 2.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "中景，沈星河转过身，看向站在通讯台后的陆怀远",
+              "shot": "镜头固定，年轻工程师转过身，看向站在通讯台后的白发男人",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "沈星河 + 侧前方平视",
+              "composition": "三分法",
+              "eyeline": "陆怀远的面部",
+              "focus": "锁定他转过来的侧脸",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                24,
+                24
+              ],
+              "seconds": 4.21,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "props": [],
+              "frame": "特写，沈星河盯着陆怀远，一字一字说话",
+              "shot": "镜头缓慢推近，年轻工程师盯着对方，一字一字说完",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "沈星河 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "陆怀远的眼睛",
+              "focus": "锁定他盯住对方的眼睛",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                25,
+                26
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "特写，陆怀远没有回答，眼睛盯着屏幕上那条拉直的波形，一只手按在台边，指节压在台面上",
+              "shot": "镜头固定，白发男人没有回答，眼睛盯着屏幕上那条拉直的波形，一只手按在台边，指节压在台面上",
+              "lens": "85mm 长焦，极浅景深",
+              "cameraPosition": "陆怀远的手与侧脸 + 侧前方平视",
+              "composition": "对角线",
+              "eyeline": "屏幕上的波形",
+              "focus": "锁定压白的指节",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.70-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium, as the young engineer turns to face the white-haired man behind the console.\n[Shot 2] At 00:02.500, the camera cuts to <Picture 2>: a slow push in on the young engineer staring at the older man, speaking one word at a time: <d>[Chinese] 名单上没有的人，怎么会用乘组编号报话。</d>\n[Shot 3] At 00:06.700, the camera cuts to <Picture 3>: a static shot, close, as the older man does not answer, eyes fixed on the flattened waveform, one hand pressed on the console edge, knuckles whitening against it.\n\noverall_soundscape: Air from the vents, low fan noise from the screen, and no voice at all between the two men.\n\nnon_diegetic_music: Low strings pressed down to almost nothing.",
+          "blocking": "沈星河在画面右侧、通讯台边；陆怀远在画面左侧台后，两人隔着通讯台相距约五步，中间隔着发亮的屏幕。",
+          "soundscape": "大厅的空调气流，屏幕散热的低鸣，两人之间没有任何说话声",
+          "music": "低频弦乐压低到近乎无声"
+        },
+        {
+          "id": "E06-09",
+          "sceneIndex": 2,
+          "cuts": [
+            {
+              "beats": [
+                27,
+                28
+              ],
+              "seconds": 4.41,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C02"
+              ],
+              "props": [],
+              "frame": "中景，陆怀远转过身对着通讯台前的几个人说话，语气在后半句压下来",
+              "shot": "镜头固定，白发男人转过身，对着通讯台前的几个人说话，说到后半句时语气加重",
+              "lens": "50mm 标准，中浅景深",
+              "cameraPosition": "陆怀远 + 平视正面",
+              "composition": "中心构图",
+              "eyeline": "通讯台前的人",
+              "focus": "锁定他的嘴与眼睛",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                29,
+                30
+              ],
+              "seconds": 5,
+              "size": "extreme-wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C02",
+                "C08"
+              ],
+              "props": [],
+              "frame": "大远景，白天大厅尽头的大屏上倒计时跳了一格，通讯台前的波形定在最后半句，红字亮着",
+              "shot": "镜头缓慢拉远，录音停在最后半句上，后面的杂音一直响，大厅尽头的屏幕上倒计时跳了一格，红字亮着",
+              "lens": "24mm 广角，大景深",
+              "cameraPosition": "大厅 + 高位俯视 25°",
+              "composition": "对称",
+              "eyeline": "尽头的屏幕",
+              "focus": "锁定跳动的红字",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.40-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] The shot opens on <Picture 1>: a static shot, medium close, as he turns to the people at the console and speaks, his tone hardening on the second sentence: <d>[Chinese] 把这段录音封起来。</d> <d>[Chinese] 查清楚之前，不许外传。</d>\n[Shot 2] At 00:04.400, the camera cuts to <Picture 2>: a slow pull out as the recording stops on the last half-sentence with static still running, and on the far screen the countdown ticks down one step, its red digits burning.\n\noverall_soundscape: Air from the vents, one short click as the recording is frozen, static running on, distant equipment fans underneath.\n\nnon_diegetic_music: Low strings sinking slowly, ending on an unresolved note.",
+          "blocking": "陆怀远在画面中央偏左转身面对通讯台方向的几人；大屏在画面右侧纵深约十步，倒计时落在右上角；众人站位不动。",
+          "soundscape": "大厅空调气流，录音被定格时的一声短响，杂音持续，随后是远处设备风扇的低鸣",
+          "music": "低频弦乐缓缓下沉，收在一个不解决的音上"
+        }
+      ],
+      "seconds": 109.19
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C01",
+    "name": "沈星河",
+    "type": "character",
+    "prompt_id": "3deafda5-9528-45ad-b8b9-9a08cae2bf78"
+  },
+  {
+    "id": "C02",
+    "name": "陆怀远",
+    "type": "character",
+    "prompt_id": "e94f4eda-816c-44e9-93f0-f4ea53a8b9ab"
+  },
+  {
+    "id": "C03",
+    "name": "韩铎",
+    "type": "character",
+    "prompt_id": "df9d85bf-af73-496b-9a78-d38d0cc01f80"
+  },
+  {
+    "id": "C04",
+    "name": "沈砚秋",
+    "type": "character",
+    "prompt_id": "b13bf058-9f56-46c8-8abf-4ceec5490648"
+  },
+  {
+    "id": "C05",
+    "name": "苏晴",
+    "type": "character",
+    "prompt_id": "f2ac090f-f6e7-4c02-a351-1f646dc335c8"
+  },
+  {
+    "id": "C06",
+    "name": "林小满",
+    "type": "character",
+    "prompt_id": "91e79b48-d8ac-4128-934d-ead7c00f883b"
+  },
+  {
+    "id": "C07",
+    "name": "周烈",
+    "type": "character",
+    "prompt_id": "18fb8d05-37eb-4ebb-920b-b7b21f490e47"
+  },
+  {
+    "id": "C08",
+    "name": "测控调度",
+    "type": "character",
+    "prompt_id": "cf261ba1-045b-4602-af61-d73bc2051bd3"
+  },
+  {
+    "id": "C09",
+    "name": "航天医学专家",
+    "type": "character",
+    "prompt_id": "14c9871a-c04a-4fe0-bd1d-57455df11c8b"
+  },
+  {
+    "id": "C10",
+    "name": "外方合作代表",
+    "type": "character",
+    "prompt_id": "ea3e930f-79ea-4a1c-b309-ba72c1a08bf5"
+  },
+  {
+    "id": "C11",
+    "name": "载荷专家",
+    "type": "character",
+    "prompt_id": "c2e58506-f6e6-44ac-8c3a-5836096ec36f"
+  },
+  {
+    "id": "S01",
+    "name": "天工站舱内",
+    "type": "scene",
+    "prompt_id": "4c4bb63e-37c8-4830-a377-977507d89200"
+  },
+  {
+    "id": "S02",
+    "name": "北京飞控中心主大厅",
+    "type": "scene",
+    "prompt_id": "9f6b71b0-6432-4ed8-b505-7162f2bb7b96"
+  },
+  {
+    "id": "S03",
+    "name": "月面试验场",
+    "type": "scene",
+    "prompt_id": "c8b36a5a-cd00-48dd-bfaf-9d27489add17"
+  },
+  {
+    "id": "S04",
+    "name": "沈家老屋书房",
+    "type": "scene",
+    "prompt_id": "10e72e33-ac6a-494c-a5a1-dd992076bcd2"
+  },
+  {
+    "id": "S05",
+    "name": "瀚海航天总部",
+    "type": "scene",
+    "prompt_id": "803feac2-170d-47bf-a7d6-6665324609c9"
+  },
+  {
+    "id": "S06",
+    "name": "文昌发射场",
+    "type": "scene",
+    "prompt_id": "240e11c3-7bd1-4cc1-9347-8d3ec92fd138"
+  },
+  {
+    "id": "S07",
+    "name": "医院病房",
+    "type": "scene",
+    "prompt_id": "7eaf949b-d05d-44c0-a84f-c3c79a737344"
+  },
+  {
+    "id": "S08",
+    "name": "飞控中心走廊",
+    "type": "scene",
+    "prompt_id": "4d785401-7cc6-4bcc-8d20-d23cff24a12c"
+  },
+  {
+    "id": "S09",
+    "name": "超算机房",
+    "type": "scene",
+    "prompt_id": "a2120617-2e57-4abd-95cd-01876b1c84ac"
+  },
+  {
+    "id": "P01",
+    "name": "沈砚秋的工作手稿",
+    "type": "prop",
+    "prompt_id": "c64a6210-cfb2-4a87-a610-eb1fc2904f80"
+  },
+  {
+    "id": "P02",
+    "name": "月壤打印补片",
+    "type": "prop",
+    "prompt_id": "5e6a68f4-7e7b-405e-8a62-5cff4f20e5e2"
+  },
+  {
+    "id": "P03",
+    "name": "断供终止函",
+    "type": "prop",
+    "prompt_id": "e02269ca-78db-4011-aa8e-3f5c52f031fb"
+  },
+  {
+    "id": "P04",
+    "name": "点火指令卡",
+    "type": "prop",
+    "prompt_id": "20fd722d-25b7-4bd9-8308-f8260ec957a2"
+  },
+  {
+    "id": "P05",
+    "name": "舱内携带的五星红旗",
+    "type": "prop",
+    "prompt_id": "0e26d0dd-e8ba-443f-8b44-35352a810084"
+  }
+]
