@@ -1,0 +1,410 @@
+{
+  "source": "星火归途",
+  "lang": "zh",
+  "summary": "近未来中国航天背景。民营航天与国家队联手，抢救失联空间站。时间、天气、断供、人心四重压力下，一群人从互相不信任到彼此托付。",
+  "characters": [
+    {
+      "id": "C01",
+      "name": "沈星河",
+      "aliases": [
+        "沈博士",
+        "观察席"
+      ],
+      "importance": "protagonist",
+      "oneLiner": "MIT博士归国的年轻工程师，只认数据不认人。",
+      "persona": {
+        "age": "28",
+        "gender": "男",
+        "build": "瘦高，肩窄，戴黑框眼镜",
+        "identity": "年轻航天工程师，归国博士",
+        "arc": "从只认数据、不信任何人的孤岛，变成愿意把后背交给团队、把指挥权再交出去的人",
+        "traits": [
+          "执拗",
+          "数据洁癖",
+          "不善社交",
+          "内心滚烫"
+        ],
+        "speech": "语速快，直来直去，经常用数字说话，紧张时会咬后槽牙"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 28-year-old Chinese male, tall and slender, narrow shoulders, black-framed glasses, short black hair slightly messy, wearing dark gray work jacket over white shirt, determined eyes, serious expression. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "黑框眼镜",
+          "深色工装夹克",
+          "瘦削脸型"
+        ]
+      },
+      "voice": {
+        "tone": "年轻男声，清亮偏薄，语速快",
+        "pace": "偏快，紧张时更快",
+        "accent": "标准普通话，无口音",
+        "tts": "A young male voice, clear and slightly thin, fast-paced, tense when under pressure, standard Mandarin, no accent"
+      }
+    },
+    {
+      "id": "C02",
+      "name": "陆怀远",
+      "aliases": [
+        "陆总师",
+        "总指挥"
+      ],
+      "importance": "major",
+      "oneLiner": "飞控中心总指挥，护短守成的老航天。",
+      "persona": {
+        "age": "55",
+        "gender": "男",
+        "build": "中等身材，发际线高，鬓角花白",
+        "identity": "飞控中心总指挥，资深总师",
+        "arc": "从护短守成、把年轻人挡在门外，到当众认错、亲手把指挥权交出去",
+        "traits": [
+          "威严",
+          "护短",
+          "保守",
+          "内心柔软"
+        ],
+        "speech": "语速慢，声音低沉，每个字都有分量，发怒时反而更轻"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 55-year-old Chinese male, medium build, high hairline, graying temples, wearing dark navy uniform jacket with epaulets, authoritative posture, deep-set eyes, weathered face. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "鬓角花白",
+          "深蓝色制服",
+          "深眼窝"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，低沉厚重，语速慢",
+        "pace": "偏慢，沉稳有力",
+        "accent": "标准普通话，带一点老派官话腔",
+        "tts": "A middle-aged male voice, deep and resonant, slow-paced, authoritative, standard Mandarin with a slight old-school official tone"
+      }
+    },
+    {
+      "id": "C03",
+      "name": "韩铎",
+      "aliases": [
+        "韩总",
+        "韩副总裁"
+      ],
+      "importance": "major",
+      "oneLiner": "民营航天瀚海航天副总裁，精于算计的对手。",
+      "persona": {
+        "age": "45",
+        "gender": "男",
+        "build": "身材匀称，西装笔挺，头发梳得一丝不苟",
+        "identity": "瀚海航天副总裁，商业航天代表",
+        "arc": "从卡断供、抢订单的算计者，到最后交出全部频段数据自证，完成一个不洗白的转身",
+        "traits": [
+          "精明",
+          "冷硬",
+          "商业脑",
+          "不是反派是对手"
+        ],
+        "speech": "语速适中，咬字清晰，永远带着商务微笑，说话像谈判"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 45-year-old Chinese male, well-proportioned build, immaculately groomed hair, wearing tailored dark gray three-piece suit, silver cufflinks, polished leather shoes, slight smirk, sharp eyes. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "三件套西装",
+          "银袖扣",
+          "一丝不苟的发型"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，清晰干练，商务感",
+        "pace": "适中，节奏控制精准",
+        "accent": "标准普通话，带一点外企腔",
+        "tts": "A middle-aged male voice, clear and articulate, business-like, moderate pace, standard Mandarin with a slight corporate accent"
+      }
+    },
+    {
+      "id": "C04",
+      "name": "沈砚秋",
+      "aliases": [
+        "爷爷",
+        "沈老"
+      ],
+      "importance": "supporting",
+      "oneLiner": "沈星河的爷爷，一辈子没上过天的老航天。",
+      "persona": {
+        "age": "78",
+        "gender": "男",
+        "build": "消瘦，背微驼，手骨节粗大",
+        "identity": "退休老航天工程师，沈星河的爷爷",
+        "arc": "静止的锚：一辈子没上过天的老航天，用手稿和最后一句话把孙子推上天",
+        "traits": [
+          "倔强",
+          "沉默",
+          "手不释卷",
+          "深沉的爱"
+        ],
+        "speech": "语速很慢，声音沙哑，话少，每句都短"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 78-year-old Chinese male, thin and slightly hunched, prominent knuckles, wearing faded blue Mao suit, reading glasses on a chain, kind but weathered face, white hair thin and sparse. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "蓝色旧中山装",
+          "老花镜链子",
+          "骨节粗大的手"
+        ]
+      },
+      "voice": {
+        "tone": "老年男声，沙哑低沉，语速很慢",
+        "pace": "很慢，字少",
+        "accent": "标准普通话，带一点江南口音",
+        "tts": "An elderly male voice, hoarse and low, very slow pace, few words, standard Mandarin with a slight Jiangnan accent"
+      }
+    },
+    {
+      "id": "C05",
+      "name": "苏晴",
+      "aliases": [
+        "苏指令长"
+      ],
+      "importance": "supporting",
+      "oneLiner": "天工站指令长，按流程办事的指挥官。",
+      "persona": {
+        "age": "32",
+        "gender": "女",
+        "build": "身材匀称，短发，航天服领口露出内衣",
+        "identity": "天工站指令长，乘组指挥官",
+        "arc": "从按流程办事的指挥官，到风暴里主动留守手动点火，把生的机会让给队友",
+        "traits": [
+          "冷静",
+          "专业",
+          "内敛",
+          "关键时刻敢扛事"
+        ],
+        "speech": "语速平稳，指令清晰，不带情绪，地面通话时声音有点闷"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 32-year-old Chinese female, average build, short black hair, wearing white and blue spacesuit with mission patches, calm expression, focused eyes, slight fatigue. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "短发",
+          "蓝白航天服",
+          "任务臂章"
+        ]
+      },
+      "voice": {
+        "tone": "年轻女声，平稳冷静，专业感",
+        "pace": "适中，指令清晰",
+        "accent": "标准普通话，无口音",
+        "tts": "A young female voice, calm and steady, professional, moderate pace, standard Mandarin, no accent"
+      }
+    },
+    {
+      "id": "C06",
+      "name": "林小满",
+      "aliases": [
+        "小满",
+        "林博主"
+      ],
+      "importance": "supporting",
+      "oneLiner": "随队记者兼科普博主，从蹭热点到成为救援后方。",
+      "persona": {
+        "age": "25",
+        "gender": "女",
+        "build": "娇小，扎马尾，背相机包",
+        "identity": "自媒体博主，随队记者",
+        "arc": "从蹭热点涨粉的自媒体，到被网暴后用一场直播把全国观众变成救援后方",
+        "traits": [
+          "活泼",
+          "敏感",
+          "善良",
+          "成长型"
+        ],
+        "speech": "语速快，声音亮，爱用语气词，直播时语速更快"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 25-year-old Chinese female, petite, ponytail, wearing casual outdoor jacket, crossbody camera bag, bright eyes, energetic expression. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "马尾辫",
+          "相机包",
+          "户外夹克"
+        ]
+      },
+      "voice": {
+        "tone": "年轻女声，清亮活泼，语速快",
+        "pace": "偏快，爱用语气词",
+        "accent": "标准普通话，带一点网络感",
+        "tts": "A young female voice, bright and lively, fast-paced, uses filler words, standard Mandarin with an internet-savvy tone"
+      }
+    },
+    {
+      "id": "C07",
+      "name": "周烈",
+      "aliases": [
+        "周工",
+        "老周"
+      ],
+      "importance": "supporting",
+      "oneLiner": "退居二线的老测控专家，倔老头。",
+      "persona": {
+        "age": "65",
+        "gender": "男",
+        "build": "精瘦，戴老式眼镜，手指关节粗大",
+        "identity": "退休测控专家，返聘顾问",
+        "arc": "从退居二线的倔老头，到重新坐回测控台，替两代人守住最后十七秒",
+        "traits": [
+          "倔强",
+          "寡言",
+          "技术过硬",
+          "外冷内热"
+        ],
+        "speech": "话少，声音哑，说一不二，不爱解释"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 65-year-old Chinese male, lean build, old-fashioned wire-rimmed glasses, wearing dark work shirt with rolled-up sleeves, gnarled fingers, stern expression. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "钢丝眼镜",
+          "卷袖工装",
+          "骨节手"
+        ]
+      },
+      "voice": {
+        "tone": "老年男声，沙哑低沉，话少",
+        "pace": "偏慢，简短有力",
+        "accent": "标准普通话，带一点北方口音",
+        "tts": "An elderly male voice, hoarse and low, few words, short and forceful, standard Mandarin with a slight northern accent"
+      }
+    },
+    {
+      "id": "C08",
+      "name": "测控调度",
+      "aliases": [
+        "调度"
+      ],
+      "importance": "minor",
+      "oneLiner": "飞控中心值班调度，功能性角色。",
+      "persona": {
+        "age": "35",
+        "gender": "男",
+        "build": "普通，坐工位的",
+        "identity": "飞控中心值班调度",
+        "arc": "N/A",
+        "traits": [
+          "专业",
+          "紧张",
+          "服从命令"
+        ],
+        "speech": "语速快，报数据，不带感情"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 35-year-old Chinese male, average build, wearing light blue work uniform, sitting at a console, headset on, focused expression. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "蓝色工装",
+          "头戴式耳机",
+          "工位显示器"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，干脆，报数据",
+        "pace": "快，机械感",
+        "accent": "标准普通话",
+        "tts": "A middle-aged male voice, crisp and mechanical, fast-paced data reporting, standard Mandarin"
+      }
+    },
+    {
+      "id": "C09",
+      "name": "航天医学专家",
+      "aliases": [
+        "医学专家"
+      ],
+      "importance": "minor",
+      "oneLiner": "航天医学专家，功能性角色。",
+      "persona": {
+        "age": "50",
+        "gender": "男",
+        "build": "中等，白大褂",
+        "identity": "航天医学中心专家",
+        "arc": "N/A",
+        "traits": [
+          "严谨",
+          "担心乘组"
+        ],
+        "speech": "语速适中，医学术语多"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 50-year-old Chinese male, medium build, wearing white lab coat over shirt, stethoscope around neck, concerned expression. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "白大褂",
+          "听诊器"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，温和专业",
+        "pace": "适中",
+        "accent": "标准普通话",
+        "tts": "A middle-aged male voice, warm and professional, moderate pace, standard Mandarin"
+      }
+    },
+    {
+      "id": "C10",
+      "name": "外方合作代表",
+      "aliases": [
+        "外方代表"
+      ],
+      "importance": "minor",
+      "oneLiner": "外方合作代表，功能性角色。",
+      "persona": {
+        "age": "40",
+        "gender": "男",
+        "build": "白人，西装",
+        "identity": "国际合作方代表",
+        "arc": "N/A",
+        "traits": [
+          "礼貌",
+          "务实"
+        ],
+        "speech": "说英语，带翻译"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 40-year-old Caucasian male, medium build, wearing dark suit, diplomatic demeanor, polite smile. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "深色西装",
+          "外交气质"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，英语，商务感",
+        "pace": "适中",
+        "accent": "English with slight European accent",
+        "tts": "A middle-aged male voice, English, diplomatic, moderate pace, slight European accent"
+      }
+    },
+    {
+      "id": "C11",
+      "name": "载荷专家",
+      "aliases": [
+        "载荷专家"
+      ],
+      "importance": "minor",
+      "oneLiner": "载荷专家，功能性角色。",
+      "persona": {
+        "age": "38",
+        "gender": "男",
+        "build": "中等，航天服",
+        "identity": "天工站载荷专家，乘组成员",
+        "arc": "N/A",
+        "traits": [
+          "专注",
+          "技术宅"
+        ],
+        "speech": "语速快，技术术语多"
+      },
+      "image": {
+        "sheet": "Character reference sheet: left half-body portrait + right side three-view (front/side/back) + detail strip. 38-year-old Chinese male, medium build, wearing white and blue spacesuit, focused expression, glasses. Cinematic lighting, photorealistic, 8K detail.",
+        "anchors": [
+          "航天服",
+          "眼镜"
+        ]
+      },
+      "voice": {
+        "tone": "中年男声，技术宅，语速快",
+        "pace": "偏快",
+        "accent": "标准普通话",
+        "tts": "A middle-aged male voice, tech-savvy, fast-paced, standard Mandarin"
+      }
+    }
+  ]
+}

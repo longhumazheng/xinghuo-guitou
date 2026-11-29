@@ -1,0 +1,1623 @@
+{
+  "episodes": [
+    {
+      "ep": 1,
+      "segments": [
+        {
+          "id": "E01-01",
+          "sceneIndex": 1,
+          "blocking": "A young man stands center-left, holding a contract with both hands; a young woman stands lower-right holding a phone; audience in background.",
+          "soundscape": "paper tearing, crowd gasp, camera shutters",
+          "cuts": [
+            {
+              "beats": [
+                1,
+                2
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河双手攥着一份合同，从中间猛地撕成两半，纸屑从指间落下。聚光灯打在手上。",
+              "shot": "特写推近，年轻男人双手攥着合同从中间撕成两半，纸屑从指间落下。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "hands + eye-level front",
+              "composition": "center composition",
+              "eyeline": "the contract",
+              "focus": "locked on hands and contract",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                3,
+                3
+              ],
+              "seconds": 4.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C06"
+              ],
+              "frame": "中景：林小满举着手机瞪大眼睛，弹幕在手机屏幕上飞快滚动。",
+              "shot": "中景固定镜头，年轻女人举着手机瞪大眼睛，手机屏幕上弹幕飞快滚动。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "young woman + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "phone screen",
+              "focus": "locked on young woman upper body",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. A young man tears a contract in half with both hands, paper pieces falling from his fingers, spotlight on his hands.\n[Shot 2] At 00:04.500, the camera cuts to medium shot, static shot. A young woman holds up her phone, eyes wide, live comments scrolling on screen. <d>[Chinese] 哎？！他把合同撕了？家人们这什么情况？</d>, young woman speaking excitedly, live streaming.\n\noverall_soundscape: Sharp paper tearing sound, crowd gasps, camera shutters clicking.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-02",
+          "sceneIndex": 1,
+          "blocking": "A young man stands center on stage under spotlight; audience flashes below; a young woman holds phone in the crowd.",
+          "soundscape": "applause, camera flashes, crowd cheers",
+          "cuts": [
+            {
+              "beats": [
+                4,
+                5
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C01",
+                "C06"
+              ],
+              "frame": "全景：领奖台上，沈星河接过奖杯，聚光灯打在脸上；台下闪光灯一片，林小满举着手机直播。",
+              "shot": "全景拉远，领奖台上年轻男人接过奖杯，台下闪光灯一片，年轻女人举着手机直播。",
+              "lens": "35mm wide angle, deep depth of field",
+              "cameraPosition": "stage + low angle 15°",
+              "composition": "symmetrical composition",
+              "eyeline": "front audience",
+              "focus": "locked on young man full body",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                6,
+                6
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C06"
+              ],
+              "frame": "中景：林小满举着手机，凑上前，声音兴奋，弹幕在屏幕上滚动。",
+              "shot": "中景固定镜头，年轻女人举着手机凑上前，声音兴奋地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "young woman + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "camera direction",
+              "focus": "locked on young woman upper body",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, pull out. On stage, a young man receives a trophy under spotlight, camera flashes below.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. A young woman holds up her phone, leans forward, speaking excitedly. <d>[Chinese] 家人们看到没！这就是咱们华人工程师的实力！</d>, young woman live streaming, comments scrolling.\n\noverall_soundscape: Applause from audience, camera shutters clicking, crowd cheering.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-03",
+          "sceneIndex": 1,
+          "blocking": "A young man stands center on stage, looking down at wristband; expression changes instantly.",
+          "soundscape": "wristband vibration, music cuts out",
+          "cuts": [
+            {
+              "beats": [
+                7,
+                8
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河手腕上的手环连震三下，他低头瞥了一眼，脸色瞬间变了。",
+              "shot": "特写推近，手腕上的手环连震三下，他低头瞥了一眼，脸色瞬间变了。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "wrist + high angle 30°",
+              "composition": "center composition",
+              "eyeline": "wristband",
+              "focus": "locked on wristband",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                9,
+                9
+              ],
+              "seconds": 3.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河脸色发紧，手指按在手环上，声音压低。",
+              "shot": "特写固定镜头，他脸色发紧，手指按在手环上，低声说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "face + eye-level front",
+              "composition": "center composition",
+              "eyeline": "front",
+              "focus": "locked on facial expression",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. Wristband vibrates three times on wrist; he glances down, expression changes instantly.\n[Shot 2] At 00:04.500, the camera cuts to close-up, static shot. His face tightens, fingers pressing on wristband. <d>[Chinese] 抱歉，我需要接个消息。</d>, speaking quietly to himself.\n\noverall_soundscape: Wristband buzzing, background music cuts abruptly.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-04",
+          "sceneIndex": 1,
+          "blocking": "A middle-aged man walks up onto stage from below, holding a bound contract, smiling as he offers it.",
+          "soundscape": "footsteps, paper rustling",
+          "cuts": [
+            {
+              "beats": [
+                10,
+                10
+              ],
+              "seconds": 3.5,
+              "size": "medium",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C03"
+              ],
+              "frame": "中景：韩铎从台下走上来，手里拿着一份装订好的合同，笑眯眯递过来。",
+              "shot": "中景跟拍，中年男人从台下走上来，手里拿着合同笑眯眯递过来。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "front toward young man",
+              "focus": "locked on middle-aged man upper body",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                11,
+                11
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "frame": "中景：韩铎拍了拍合同，语气从容，笑眯眯看着对方。",
+              "shot": "中景固定镜头，中年男人拍了拍合同，语气从容地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "front toward young man",
+              "focus": "locked on middle-aged man face",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, tracking shot. A middle-aged man walks up onto stage, holding a bound contract, smiling as he offers it.\n[Shot 2] At 00:03.500, the camera cuts to medium shot, static shot. He pats the contract, speaking calmly. <d>[Chinese] 沈博士，年薪七位数，总师位置给你留着。</d>, middle-aged man speaking calmly, smiling.\n\noverall_soundscape: Leather shoes on steps, paper pages rustling.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-05",
+          "sceneIndex": 1,
+          "blocking": "A young man does not take the contract; fingers swipe rapidly on wristband; pupils contract; whispers to himself.",
+          "soundscape": "wristband tapping, breathing",
+          "cuts": [
+            {
+              "beats": [
+                12,
+                13
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河没接合同，手指在手环上快速划了两下，瞳孔猛地缩了一下。",
+              "shot": "特写推近，他没接合同，手指在手环上快速划了两下，瞳孔猛地缩了一下。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "face + eye-level front",
+              "composition": "center composition",
+              "eyeline": "wristband screen",
+              "focus": "locked on eyes",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                14,
+                14
+              ],
+              "seconds": 4.5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河脸色发白，声音压得很低，像自言自语。",
+              "shot": "特写固定镜头，他脸色发白，低声自言自语。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "face + eye-level front",
+              "composition": "center composition",
+              "eyeline": "front",
+              "focus": "locked on lips",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. He does not take the contract; fingers swipe rapidly on wristband; pupils contract sharply.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. His face goes pale. <d>[Chinese] 天工站失联了？氧气只剩四十八小时？</d>, whispering to himself, voice very low.\n\noverall_soundscape: Wristband tapping sounds, rapid breathing.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-06",
+          "sceneIndex": 1,
+          "blocking": "Middle-aged man's smile freezes; he reaches out to pat young man's shoulder; young man steps back; grabs contract and tears it.",
+          "soundscape": "paper tearing, gasps",
+          "cuts": [
+            {
+              "beats": [
+                15,
+                15
+              ],
+              "seconds": 3.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "frame": "中景：韩铎笑容僵了一下，又很快恢复。",
+              "shot": "中景固定镜头，中年男人笑容僵了一下，又很快恢复。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "focus": "locked on middle-aged man face",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                16,
+                16
+              ],
+              "seconds": 4,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "frame": "中景：韩铎伸手要按沈星河肩膀，语气从容。",
+              "shot": "中景固定镜头，中年男人伸手要按对方肩膀，语气从容地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "focus": "locked on middle-aged man hand",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                17,
+                18
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河往后退了半步，避开他的手，拿起合同哗啦撕成两半。",
+              "shot": "特写推近，他往后退了半步，避开对方的手，拿起合同哗啦一声撕成两半。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "young man + eye-level front",
+              "composition": "center composition",
+              "eyeline": "contract",
+              "focus": "locked on hands and contract",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 3.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. Middle-aged man's smile freezes, then recovers.\n[Shot 2] At 00:03.500, the camera cuts to medium shot, static shot. He reaches out to pat the young man's shoulder. <d>[Chinese] 沈博士，先把奖领完，私事下台再说。</d>, middle-aged man speaking smoothly.\n[Shot 3] At 00:07.500, the camera cuts to close-up, push in. The young man steps back, avoids his hand, grabs the contract and tears it in half with a loud rip.\n\noverall_soundscape: Contract paper tearing loudly, audience gasping.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-07",
+          "sceneIndex": 1,
+          "blocking": "Stage goes quiet; young man places trophy down and walks off; young woman chases after; middle-aged man stands frozen on stage.",
+          "soundscape": "silence, footsteps, trophy clinking",
+          "cuts": [
+            {
+              "beats": [
+                19,
+                20
+              ],
+              "seconds": 5,
+              "size": "wide",
+              "camera": "Pull Out",
+              "characters": [
+                "C01"
+              ],
+              "frame": "全景：全场安静了，闪光灯停了，沈星河站在台上说话。",
+              "shot": "全景拉远，全场安静了，闪光灯停了，他站在台上说话。",
+              "lens": "35mm wide angle, deep depth of field",
+              "cameraPosition": "stage + low angle",
+              "composition": "symmetrical composition",
+              "eyeline": "audience",
+              "focus": "locked on young man full body",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                21,
+                22
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Tracking Shot",
+              "characters": [
+                "C01",
+                "C06"
+              ],
+              "frame": "中景：沈星河把奖杯往台上一放，转身往后台走，林小满举着手机追上去。",
+              "shot": "中景跟拍，他把奖杯往台上一放，转身往后台走，年轻女人举着手机追上去。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "two people + eye-level side",
+              "composition": "rule of thirds",
+              "eyeline": "direction of walking",
+              "focus": "locked on their backs",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                23,
+                23
+              ],
+              "seconds": 4.5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C03"
+              ],
+              "frame": "中景：韩铎站在台上，看着手里的两半合同，脸色铁青。",
+              "shot": "中景固定镜头，中年男人站在台上，看着手里的两半合同，脸色铁青。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "composition": "center composition",
+              "eyeline": "the torn contract",
+              "focus": "locked on middle-aged man face",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, pull out. The whole stage goes quiet, camera flashes stop. <d>[Chinese] 奖我不要了。合同你拿回去。</d>, young man speaking firmly.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, tracking shot. He places the trophy down on stage, turns and walks toward backstage; the young woman chases after him holding her phone. <d>[Chinese] 哎！沈博士！你等等我啊！</d>, young woman calling out.\n[Shot 3] At 00:10.000, the camera cuts to medium shot, static shot. Middle-aged man stands on stage, looking at the torn contract pieces in his hands, face dark with anger.\n\noverall_soundscape: Silence from audience, trophy clinking on stage, footsteps walking away.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-08",
+          "sceneIndex": 1,
+          "blocking": "Backstage dressing room; young man kneels by open suitcase, rummaging for ID; sweat on forehead.",
+          "soundscape": "zipper, clothes rustling, heavy breathing",
+          "cuts": [
+            {
+              "beats": [
+                24,
+                25
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：后台休息室里，沈星河拉开行李箱翻找身份证，额头上冒出细汗。",
+              "shot": "中景推近，后台休息室里他拉开行李箱翻找身份证，额头上冒出细汗。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "young man + eye-level side",
+              "composition": "rule of thirds",
+              "eyeline": "inside suitcase",
+              "focus": "locked on young man upper body",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                26,
+                27
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河把箱子整个翻过来抖了抖，没东西掉出来，嘴里嘟囔着。",
+              "shot": "特写固定镜头，他把箱子整个翻过来抖了抖，没东西掉出来，嘴里嘟囔着。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "young man + eye-level front",
+              "composition": "center composition",
+              "eyeline": "the suitcase",
+              "focus": "locked on hands and suitcase",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, push in. Backstage dressing room; he yanks open a suitcase and rummages for ID, sweat on his forehead.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. He flips the whole suitcase upside down and shakes it, nothing falls out. <d>[Chinese] 身份证呢？我明明放兜里了。</d>, young man muttering anxiously.\n\noverall_soundscape: Suitcase zipper opening, clothes rustling, heavy breathing.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-09",
+          "sceneIndex": 1,
+          "blocking": "His hand hits a hardcover notebook at the bottom of suitcase; he pulls it out; yellowed kraft cover with ink writing; flips through pages; frowns.",
+          "soundscape": "paper flipping, heartbeat",
+          "cuts": [
+            {
+              "beats": [
+                28,
+                30
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他的手碰到箱底一本硬壳本子，抽出来，泛黄牛皮纸封面写着钢笔字，翻了两页眉头皱起来。",
+              "shot": "特写推近，他的手碰到箱底一本硬壳本子，抽出来，泛黄牛皮纸封面写着钢笔字，翻了两页眉头皱起来。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "hands + high angle 30°",
+              "composition": "center composition",
+              "eyeline": "the notebook",
+              "focus": "locked on the notebook",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                31,
+                32
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Static Shot",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河眼神发直，低声说话，门外传来敲门声。",
+              "shot": "特写固定镜头，他眼神发直，低声说话，门外传来敲门声。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "face + eye-level front",
+              "composition": "center composition",
+              "eyeline": "the notebook",
+              "focus": "locked on eyes",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. His hand hits a hardcover notebook at the bottom of the suitcase; he pulls it out; yellowed kraft cover with ink writing; he flips through two pages and frowns.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. His eyes go wide, staring at the notebook. <d>[Chinese] 爷爷的手稿？怎么会在我箱子里？</d>, young man whispering, voice soft; knocking sounds at the door.\n\noverall_soundscape: Old paper pages flipping, distant knocking on door, heartbeat rising.\n\nnon_diegetic_music: N/A"
+        },
+        {
+          "id": "E01-10",
+          "sceneIndex": 1,
+          "blocking": "Voice from outside door urging him; he shoves notebook into inner jacket pocket, grabs suitcase, walks out; door slams shut; camera lingers on pocket bulge.",
+          "soundscape": "door slamming, footsteps",
+          "cuts": [
+            {
+              "beats": [
+                33,
+                34
+              ],
+              "seconds": 5,
+              "size": "medium",
+              "camera": "Static Shot",
+              "characters": [
+                "C01",
+                "C08"
+              ],
+              "frame": "中景：门外工作人员喊着，沈星河把手稿塞进外套内袋，拉着箱子站起来。",
+              "shot": "中景固定镜头，门外传来喊声，他把手稿塞进外套内袋，拉着箱子站起来。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "cameraPosition": "young man + eye-level front",
+              "composition": "rule of thirds",
+              "eyeline": "door",
+              "focus": "locked on young man upper body",
+              "stability": "stable"
+            },
+            {
+              "beats": [
+                35,
+                36
+              ],
+              "seconds": 5,
+              "size": "close",
+              "camera": "Push In",
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他拎着箱子快步走出休息室，门砰地关上，镜头给到内袋鼓鼓的轮廓，手稿一角露出来。",
+              "shot": "特写推近，他拎着箱子快步走出休息室，门砰地关上，镜头给到内袋鼓鼓的轮廓，手稿一角露出来。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "cameraPosition": "jacket pocket + eye-level side",
+              "composition": "center composition",
+              "eyeline": "the pocket bulge",
+              "focus": "locked on the notebook corner",
+              "stability": "stable"
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. Voice calls from outside the door. <d>[Chinese] 沈博士！登机口要关了！快一点！</d>, urgent voice from off-screen. He shoves the notebook into his inner jacket pocket, grabs his suitcase and stands up.\n[Shot 2] At 00:05.000, the camera cuts to close-up, push in. He hurries out of the room pulling the suitcase, the door slams shut behind him; camera lingers on the bulge of his inner jacket pocket, the corner of the notebook peeking out.\n\noverall_soundscape: Door slamming loudly, hurried footsteps down hallway.\n\nnon_diegetic_music: N/A"
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "segments": [
+        {
+          "blocking": "A young man sits in the back row of the observation area, sitting upright, staring at the big screen; others around him listen to the report on stage.",
+          "cuts": [
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景固定镜头，飞控大厅里年轻男人坐在观察席最后一排，后背挺得笔直，盯着大屏上的轨道曲线。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "big screen",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：飞控大厅里，沈星河坐在观察席最后一排，后背挺得笔直，盯着大屏上的轨道曲线。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                1,
+                3
+              ]
+            },
+            {
+              "focus": "locked on mouth",
+              "shot": "特写推近，主席台上的人对着话筒念报告，大屏上红色残差线微微抖动。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "microphone",
+              "camera": "Push In",
+              "seconds": 5,
+              "characters": [
+                "C08"
+              ],
+              "frame": "特写：主席台上，测控调度对着话筒念报告，大屏上红色残差线微微抖动。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "microphone + eye-level front",
+              "beats": [
+                4,
+                4
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. In the flight control hall, a young man sits in the back row of the observation area, sitting upright, staring at the big screen.\n[Shot 2] At 00:05.000, the camera cuts to close-up, push in. On stage, a technician speaks into the microphone. <d>[Chinese] 测控组：天工站轨道参数稳定，偏差在范围内。</d>, technician speaking steadily. The red residual line on the big screen flickers slightly.\n\noverall_soundscape: Projector humming, distant microphone feedback, faint chatter in the audience.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "projector hum, distant microphone feedback",
+          "id": "E02-01"
+        },
+        {
+          "blocking": "On stage, a middle-aged man holds a laser pointer and points at the screen, summarizing the report.",
+          "cuts": [
+            {
+              "focus": "locked on middle-aged man full body",
+              "shot": "全景固定镜头，主席台上中年男人拿着激光笔指着屏幕，正在做总结。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "big screen",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "全景：主席台上，陆怀远拿着激光笔指着屏幕，正在做总结。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "stage + low angle",
+              "beats": [
+                5,
+                6
+              ]
+            },
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人拿着激光笔指着屏幕，语气沉稳地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "big screen",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远拿着激光笔指着屏幕，语气沉稳地做总结。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                7,
+                7
+              ]
+            },
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人放下激光笔，端起茶杯，语气平缓地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "audience",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远放下激光笔，端起茶杯，语气平缓地说话。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                8,
+                8
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, static shot. On stage, a middle-aged man holds a laser pointer and points at the screen.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. He speaks steadily. <d>[Chinese] 结论很明确：设备老化叠加太阳风暴，影响已过。</d>, middle-aged man speaking calmly.\n[Shot 3] At 00:10.000, the camera cuts to medium shot, static shot. He puts down the laser pointer and picks up his teacup. <d>[Chinese] 天工站信号会在六小时内恢复，大家可以放心。</d>, middle-aged man speaking calmly.\n\noverall_soundscape: Laser pointer clicking, projector humming, distant notebook closing sounds.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "laser pointer click, notebook closing",
+          "id": "E02-02"
+        },
+        {
+          "blocking": "Audience below nods and starts packing up; someone stretches; someone yawns in the back row.",
+          "cuts": [
+            {
+              "focus": "locked on audience midground",
+              "shot": "中景右摇，台下人群一片点头声，有人收拾笔记本，有人伸懒腰，后排有人打哈欠。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "various directions",
+              "camera": "Pan Right",
+              "seconds": 5,
+              "characters": [],
+              "frame": "中景：台下一片点头声，有人开始收拾笔记本，有人伸懒腰，后排有人打了个哈欠。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "audience + eye-level side",
+              "beats": [
+                9,
+                10
+              ]
+            }
+          ],
+          "h3Prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, pan right. Audience below nods, some start packing notebooks, someone stretches, someone yawns in the back row.\n\noverall_soundscape: Notebooks closing, chairs scraping, distant yawns and chuckles.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "notebook closing, chairs scraping, yawns",
+          "id": "E02-03"
+        },
+        {
+          "blocking": "The young man remains seated in the back row, pulls out a pen and writes rapidly on a napkin, glancing up at the screen and back down repeatedly.",
+          "cuts": [
+            {
+              "focus": "locked on hands and pen",
+              "shot": "特写推近，年轻男人从口袋里掏出笔，在餐巾纸上飞快写着，抬头对照大屏又低头改。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "napkin paper",
+              "camera": "Push In",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河从口袋里掏出一支笔，在餐巾纸上飞快写着什么，抬头对照大屏又低头改。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "hands + high angle 30°",
+              "beats": [
+                11,
+                12
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写固定镜头，他写了三行数字，抬头又看了一眼大屏，眉头越皱越紧，笔停在半空。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "big screen",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他写了三行数字，抬头又看了一眼大屏，眉头越皱越紧，笔停在半空。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                13,
+                14
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写固定镜头，他偷偷瞥了一眼周围，旁边的人都在打哈欠，没人注意他，他低声说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "surrounding people",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他偷偷瞥了一眼周围，旁边的人都在打哈欠，没人注意他，他低声说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                15,
+                16
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. He pulls out a pen from his pocket, writes rapidly on a napkin, glances up at the big screen and back down.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. He writes three lines of numbers, glances up at the screen again, frowns deeper, pen hovering mid-air.\n[Shot 3] At 00:10.000, the camera cuts to close-up, static shot. He sneaks a glance around; people nearby are yawning, nobody notices him. <d>[Chinese] 不对。残差在扩大，不是收敛。</d>, young man whispering to himself, voice very soft.\n\noverall_soundscape: Pen scratching on paper, rapid breathing, distant chatter from other attendees.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "pen scratching paper, rapid breathing",
+          "id": "E02-04"
+        },
+        {
+          "blocking": "He flips the napkin over and writes two more lines, circling something; then glances around again as the meeting ends and people start filing out.",
+          "cuts": [
+            {
+              "focus": "locked on hands and pen",
+              "shot": "特写固定镜头，他把餐巾纸翻过来，又写了两行，在旁边画了个圈，偷偷瞥了一眼周围。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "napkin paper",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他把餐巾纸翻过来，又写了两行，在旁边画了个圈，偷偷瞥了一眼周围。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "hands + high angle 30°",
+              "beats": [
+                17,
+                18
+              ]
+            },
+            {
+              "focus": "locked on crowd",
+              "shot": "全景拉远，散会了，人群往外走，椅子挪动声和说话声混在一起，中年男人从台上下来路过观察席。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "exits",
+              "camera": "Pull Out",
+              "seconds": 5,
+              "characters": [
+                "C01",
+                "C02"
+              ],
+              "frame": "全景：散会了，人群往外走，椅子挪动声和说话声混在一起，陆怀远从台上下来路过观察席。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hall + eye-level",
+              "beats": [
+                19,
+                20
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, static shot. He flips the napkin over, writes two more lines, circles something, then sneaks a glance around.\n[Shot 2] At 00:05.000, the camera cuts to wide shot, pull out. The meeting ends; people file out, chairs scraping and chatter mixing together. A middle-aged man comes down from the stage, passing by the observation area.\n\noverall_soundscape: Paper flipping, chairs scraping, crowd murmuring and footsteps.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "paper flipping, chairs scraping, crowd murmuring",
+          "id": "E02-05"
+        },
+        {
+          "blocking": "The middle-aged man stops and looks at the young man, who stands up straight; they exchange a few words.",
+          "cuts": [
+            {
+              "focus": "locked on both faces",
+              "shot": "中景固定镜头，中年男人停下脚步，上下打量年轻男人，年轻男人站直了，眼神直视他。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "each other",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C01",
+                "C02"
+              ],
+              "frame": "中景：陆怀远停下脚步，上下打量沈星河，沈星河站直了，眼神直视他。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "two people + eye-level side",
+              "beats": [
+                21,
+                21
+              ]
+            },
+            {
+              "focus": "locked on young man face",
+              "shot": "中景固定镜头，年轻男人站直了，眼神直视中年男人，语气坚定。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "middle-aged man",
+              "camera": "Static Shot",
+              "seconds": 4,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：沈星河站直了，眼神直视陆怀远，语气坚定。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level front",
+              "beats": [
+                22,
+                22
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. The middle-aged man stops and looks the young man up and down. <d>[Chinese] 你就是沈星河？海外回来的那个。</d>, middle-aged man speaking.\n[Shot 2] At 00:04.500, the camera cuts to medium shot, static shot. The young man stands up straight, meeting his gaze. <d>[Chinese] 是。我想进救援核心组。</d>, young man speaking firmly.\n\noverall_soundscape: Footsteps stopping, faint background chatter fading.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "footsteps stopping",
+          "id": "E02-06"
+        },
+        {
+          "blocking": "The middle-aged man nods and speaks calmly, then pats his shoulder and walks away.",
+          "cuts": [
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人点点头，语气平淡地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远点点头，语气平淡地说话。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                23,
+                23
+              ]
+            },
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人拍了拍他肩膀，转身走了。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远拍了拍他肩膀，转身走了。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                24,
+                24
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. The middle-aged man nods, speaks calmly. <d>[Chinese] 你的履历我看了，很光鲜。MIT博士，三年。</d>, middle-aged man speaking.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. He pats the young man's shoulder. <d>[Chinese] 但观察席就是你的位置。这里缺的是听话的人。</d>, middle-aged man speaking, then turns and walks away.\n\noverall_soundscape: Fabric brushing as he pats the shoulder, fading footsteps of the departing man.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "fabric brushing, fading footsteps",
+          "id": "E02-07"
+        },
+        {
+          "blocking": "The young man stands alone, watching the middle-aged man walk away; he clutches the draft paper in his hand; someone pats his shoulder and walks past shaking their head.",
+          "cuts": [
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景固定镜头，年轻男人站在原地，看着中年男人的背影，手里攥着三页草稿纸，嘴唇动了动没说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "departing figure",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：沈星河站在原地，看着陆怀远的背影，手里攥着那三页草稿纸，嘴唇动了动没说话。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                25,
+                26
+              ]
+            },
+            {
+              "focus": "locked on hands",
+              "shot": "特写固定镜头，旁边有人路过拍了拍他肩膀摇摇头走了，他把草稿纸悄悄塞进外套内袋，贴着那本手稿的位置。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "inner pocket",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：旁边有人路过拍了拍他肩膀摇摇头走了，他把草稿纸悄悄塞进外套内袋，贴着那本手稿的位置。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "chest pocket + eye-level side",
+              "beats": [
+                27,
+                28
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. The young man stands still, watching the middle-aged man's back walk away, clutching three pages of draft paper in his hand, lips moving but saying nothing.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. Someone walks past, pats his shoulder and shakes their head; he quietly tucks the draft paper into his inner jacket pocket, right next to the notebook.\n\noverall_soundscape: Fading footsteps, fabric brushing as someone pats his shoulder.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "distant footsteps, fabric brushing",
+          "id": "E02-08"
+        },
+        {
+          "blocking": "He looks up at the big screen again; the red residual line jumps again, bigger than before; he bites his lip.",
+          "cuts": [
+            {
+              "focus": "locked on eyes",
+              "shot": "特写推近，他抬头又看了一眼大屏，红色残差线又跳了一下，幅度比刚才大了，他咬了咬嘴唇。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "big screen",
+              "camera": "Push In",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：他抬头又看了一眼大屏，红色残差线又跳了一下，幅度比刚才大了，他咬了咬嘴唇。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                29,
+                30
+              ]
+            },
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景固定镜头，他站在大厅门口，回头看了一眼大屏，红色残差线又跳了一下，他咬了咬牙转身走进走廊深处。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "big screen",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：他站在大厅门口，回头看了一眼大屏，红色残差线又跳了一下，他咬了咬牙转身走进走廊深处。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                31,
+                32
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, push in. He looks up at the big screen again; the red residual line jumps again, bigger than before; he bites his lip.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. He stands at the hall entrance, glances back at the big screen; the red line jumps again; he grits his teeth and turns to walk deep into the hallway.\n\noverall_soundscape: Screen humming, fading footsteps in the hall.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "screen hum, distant footsteps",
+          "id": "E02-09"
+        },
+        {
+          "blocking": "The hall door closes behind him; the empty hallway stretches ahead, pale lighting; only his footsteps echo.",
+          "cuts": [
+            {
+              "focus": "locked on young man back",
+              "shot": "全景跟拍，他咬了咬牙，转身走出大厅，门在身后关上，走廊里空荡荡的，灯光惨白。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "down the hallway",
+              "camera": "Tracking Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "全景：他咬了咬牙，转身走出大厅，门在身后关上，走廊里空荡荡的，灯光惨白。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level behind",
+              "beats": [
+                33,
+                34
+              ]
+            },
+            {
+              "focus": "locked on mouth",
+              "shot": "特写固定镜头，走廊里只有他一个人的脚步声，他低声说了一句。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "down the hallway",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：走廊里只有他一个人的脚步声，他低声说了一句。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level side",
+              "beats": [
+                35,
+                35
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, tracking shot. He grits his teeth, turns and walks out of the hall; the door closes behind him. The empty hallway stretches ahead under pale lighting.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. Only his footsteps echo in the empty hallway. <d>[Chinese] 六小时？我看连六分钟都悬。</d>, young man muttering quietly, voice echoing.\n\noverall_soundscape: Heavy door closing, echoing footsteps on tile floor, distant hum of the building.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "door closing, echoing footsteps",
+          "id": "E02-10"
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "segments": [
+        {
+          "blocking": "In the hallway, a young man quickly catches up with the departing expert group, holding three pages of draft paper.",
+          "cuts": [
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景跟拍，走廊里年轻男人快步追上散会的人群，手里举着三页草稿纸，拦在人群前面。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "ahead",
+              "camera": "Tracking Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：走廊里，沈星河快步追上散会的专家组，手里举着三页草稿纸，拦在人群前面。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                1,
+                2
+              ]
+            },
+            {
+              "focus": "locked on mouth",
+              "shot": "特写固定镜头，年轻男人把草稿纸摊在墙上，大声喊。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "crowd ahead",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河把草稿纸摊在墙上，大声喊。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                3,
+                3
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, tracking shot. In the hallway, a young man quickly catches up with the departing group, holding three pages of draft paper, blocking their way.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. He slaps the draft paper on the wall and shouts. <d>[Chinese] 等一下！你们算错了！风暴早到十七分钟！</d>, young man shouting urgently.\n\noverall_soundscape: Rapid footsteps on tile, paper rustling as he slaps it on the wall.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "rapid footsteps, paper rustling",
+          "id": "E03-01"
+        },
+        {
+          "blocking": "About ten people in the hallway turn to look at him; some frown, some exchange glances, some pull out their phones to check the time.",
+          "cuts": [
+            {
+              "focus": "locked on crowd midground",
+              "shot": "全景固定镜头，走廊里十几个人回头看他，有人皱眉，有人交换眼神，有人掏出手机看时间。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [],
+              "frame": "全景：走廊里十几个人回头看他，有人皱眉，有人交换眼神，有人掏出手机看时间。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level",
+              "beats": [
+                4,
+                4
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写固定镜头，年轻男人指着草稿纸，语气急切地说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "crowd",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河指着草稿纸，语气急切地说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                5,
+                5
+              ]
+            },
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景左摇，他指着草稿纸上的一行数字，又指向走廊尽头大屏的方向。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "big screen",
+              "camera": "Pan Left",
+              "seconds": 4,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：他指着草稿纸上的一行数字，又指向走廊尽头大屏的方向。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                6,
+                6
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 9.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, static shot. About ten people in the hallway turn to look at him; some frown, some exchange glances, some pull out their phones.\n[Shot 2] At 00:04.500, the camera cuts to close-up, static shot. He points at the draft paper, speaking urgently. <d>[Chinese] 官方结论算早了，真正的二次风暴还在路上！</d>, young man speaking urgently.\n[Shot 3] At 00:09.000, the camera cuts to medium shot, pan left. He points at a line of numbers on the draft paper, then gestures toward the big screen at the end of the hallway.\n\noverall_soundscape: Crowd murmuring, phone screens clicking, faint footsteps.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "murmuring, phone screens clicking",
+          "id": "E03-02"
+        },
+        {
+          "blocking": "A middle-aged man has just reached the hallway entrance; he stops when he hears this, turns around with a stern face, and walks over step by step.",
+          "cuts": [
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人刚走到走廊口，听到这话脚步停了，转过身，脸色沉下来，一步步走过来。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远刚走到走廊口，听到这话脚步停了，转过身，脸色沉下来，一步步走过来。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                7,
+                8
+              ]
+            },
+            {
+              "focus": "locked on mouth",
+              "shot": "特写固定镜头，中年男人脸色阴沉地说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 2.5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "特写：陆怀远脸色阴沉地说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                9,
+                9
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写固定镜头，年轻男人直视他，语气坚定地说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "middle-aged man",
+              "camera": "Static Shot",
+              "seconds": 4.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河直视他，语气坚定地说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                10,
+                10
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 4.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. A middle-aged man has just reached the hallway entrance; he stops, turns around with a stern face, and walks over step by step.\n[Shot 2] At 00:04.500, the camera cuts to close-up, static shot. He speaks with a dark expression. <d>[Chinese] 你说什么？再说一遍。</d>, middle-aged man speaking coldly.\n[Shot 3] At 00:07.000, the camera cuts to close-up, static shot. The young man meets his gaze firmly. <d>[Chinese] 我说你们算错了！十七分钟！就差十七分钟！</d>, young man speaking firmly.\n\noverall_soundscape: Footsteps stopping, leather shoes clicking on tile, crowd murmuring fading.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "footsteps stopping, leather shoes on tile",
+          "id": "E03-03"
+        },
+        {
+          "blocking": "People around stop and step back half a pace, clearing a space for the two of them; the middle-aged man speaks coldly.",
+          "cuts": [
+            {
+              "focus": "locked on mouth",
+              "shot": "特写固定镜头，中年男人语气冰冷地说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 2.5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "特写：陆怀远语气冰冷地说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                11,
+                11
+              ]
+            },
+            {
+              "focus": "locked on crowd edges",
+              "shot": "全景固定镜头，周围的人都停下脚步，往后退了半步，给两人让出空地。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "two people center",
+              "camera": "Static Shot",
+              "seconds": 4,
+              "characters": [],
+              "frame": "全景：周围的人都停下脚步，往后退了半步，给两人让出空地。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level",
+              "beats": [
+                12,
+                12
+              ]
+            },
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人语气严厉地说话。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 4,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远语气严厉地说话。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                13,
+                13
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写推近，年轻男人直视他，语气激动地说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "middle-aged man",
+              "camera": "Push In",
+              "seconds": 4.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河直视他，语气激动地说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                14,
+                14
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 2.50-second mark of the target video; Picture 3 (from Shot 3) aligns with the 6.50-second mark of the target video; Picture 4 (from Shot 4) aligns with the 10.50-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, static shot. He speaks coldly. <d>[Chinese] 这里不是学术研讨会。</d>, middle-aged man speaking coldly.\n[Shot 2] At 00:02.500, the camera cuts to wide shot, static shot. People around stop and step back half a pace, clearing a space for the two of them.\n[Shot 3] At 00:06.500, the camera cuts to medium shot, static shot. He speaks sternly. <d>[Chinese] 数据测控组算了三遍，你凭什么质疑？</d>, middle-aged man speaking sternly.\n[Shot 4] At 00:10.500, the camera cuts to close-up, push in. The young man meets his gaze, speaking passionately. <d>[Chinese] 就凭这十七分钟！够不够救三条命？</d>, young man speaking passionately.\n\noverall_soundscape: Footsteps stepping back, silence settling in the hallway, distant hum.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "footsteps stepping back, silence",
+          "id": "E03-04"
+        },
+        {
+          "blocking": "The hallway goes quiet; someone looks down at their watch; the middle-aged man crumples the draft paper and throws it on the ground.",
+          "cuts": [
+            {
+              "focus": "locked on middle-aged man hands",
+              "shot": "中景固定镜头，走廊里安静了。中年男人脸色铁青，把草稿纸揉成一团，扔在地上。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "ground",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：走廊里安静了。陆怀远脸色铁青，把草稿纸揉成一团，扔在地上。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                15,
+                16
+              ]
+            },
+            {
+              "focus": "locked on middle-aged man face",
+              "shot": "中景固定镜头，中年男人语气冰冷地说话，转身就走。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "young man",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C02"
+              ],
+              "frame": "中景：陆怀远语气冰冷地说话，转身就走。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "middle-aged man + eye-level front",
+              "beats": [
+                17,
+                17
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. The hallway goes quiet. A young man points at the paper and speaks urgently. <d>[Chinese] 官方结论算早了，真正的二次风暴还在路上！</d>, young man speaking urgently. Then the middle-aged man's face turns livid; he crumples the draft paper and throws it on the ground.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. He speaks coldly. <d>[Chinese] 从现在起，你被调出核心组。观察席也别待了。</d>, middle-aged man speaking coldly, then turns and walks away.\n\noverall_soundscape: Paper crumpling loudly, footsteps walking away, silence in the hallway.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "paper crumpling, watch clicking",
+          "id": "E03-05"
+        },
+        {
+          "blocking": "Several experts follow the middle-aged man and walk away; nobody looks back; the crowd disperses, leaving only the young man alone in the hallway.",
+          "cuts": [
+            {
+              "focus": "locked on young man center",
+              "shot": "全景固定镜头，几个专家跟着中年男人走了，没人回头看他。人群散了，脚步声渐渐远了，走廊里只剩年轻男人一个人。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "departing crowd",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "全景：几个专家跟着陆怀远走了，没人回头看他。人群散了，脚步声渐渐远了，走廊里只剩沈星河一个人。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level",
+              "beats": [
+                18,
+                20
+              ]
+            },
+            {
+              "focus": "locked on eyes",
+              "shot": "特写固定镜头，年轻男人站在原地，看着地上那团纸，胸口剧烈起伏，低声说话。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "ground",
+              "camera": "Static Shot",
+              "seconds": 2.5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "特写：沈星河站在原地，看着地上那团纸，胸口剧烈起伏，低声说话。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "face + eye-level front",
+              "beats": [
+                21,
+                21
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Wide shot, static shot. Several experts follow the middle-aged man and walk away; nobody looks back. The crowd disperses, footsteps fading, leaving only the young man alone in the hallway.\n[Shot 2] At 00:05.000, the camera cuts to close-up, static shot. He stands still, looking at the crumpled paper on the ground, chest heaving. <d>[Chinese] 十七分钟……三条命……</d>, young man whispering to himself, voice trembling.\n\noverall_soundscape: Footsteps fading down the hallway, echoing footsteps, distant building hum.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "footsteps fading, echoing",
+          "id": "E03-06"
+        },
+        {
+          "blocking": "He squats down and picks up the crumpled paper, unfolds and smooths it out; an older man has been leaning against the wall at the end of the hallway, watching this whole scene.",
+          "cuts": [
+            {
+              "focus": "locked on young man squatting",
+              "shot": "中景固定镜头，他蹲下来，把那团纸捡起来，展开抚平。走廊尽头，一个年长男人靠在墙上，把这一幕从头看到尾。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "paper / older man",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01",
+                "C07"
+              ],
+              "frame": "中景：他蹲下来，把那团纸捡起来，展开抚平。走廊尽头，周烈靠在墙上，把这一幕从头看到尾。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level",
+              "beats": [
+                22,
+                23
+              ]
+            },
+            {
+              "focus": "locked on both faces",
+              "shot": "中景跟拍，年长男人没说话，慢慢走过来，站在年轻男人旁边，伸出手。年轻男人抬头看他，把草稿纸递了过去。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "each other",
+              "camera": "Tracking Shot",
+              "seconds": 5,
+              "characters": [
+                "C01",
+                "C07"
+              ],
+              "frame": "中景：周烈没说话，慢慢走过来，站在沈星河旁边，伸出手。沈星河抬头看他，把草稿纸递了过去。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "two people + eye-level side",
+              "beats": [
+                24,
+                25
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. He squats down and picks up the crumpled paper, unfolds and smooths it out. At the end of the hallway, an older man has been leaning against the wall, watching this whole scene.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, tracking shot. The older man walks over slowly, stands next to him, and holds out his hand. The young man looks up at him and hands over the draft paper.\n\noverall_soundscape: Paper unfolding and smoothing, slow footsteps on tile, fabric rustling.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "paper unfolding, fabric rustling",
+          "id": "E03-07"
+        },
+        {
+          "blocking": "The older man takes the draft paper, holds it up to the light to look at the numbers; his hand pauses, his expression changes; he looks up at the young man's face, then back down at the paper.",
+          "cuts": [
+            {
+              "focus": "locked on hands and paper",
+              "shot": "特写固定镜头，年长男人接过草稿纸，凑到灯光下看了一眼上面的数字，他的手顿了一下，眼神变了。",
+              "lens": "85mm telephoto, very shallow depth of field",
+              "composition": "center composition",
+              "eyeline": "paper",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C07"
+              ],
+              "frame": "特写：周烈接过草稿纸，凑到灯光下看了一眼上面的数字，他的手顿了一下，眼神变了。",
+              "size": "close",
+              "stability": "stable",
+              "cameraPosition": "hands + high angle 30°",
+              "beats": [
+                26,
+                27
+              ]
+            },
+            {
+              "focus": "locked on both faces",
+              "shot": "中景固定镜头，年长男人抬头看了一眼年轻男人的脸，又低头看了看纸，把草稿纸叠好，塞进自己口袋，拍了拍他的肩膀。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "each other",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01",
+                "C07"
+              ],
+              "frame": "中景：周烈抬头看了一眼沈星河的脸，又低头看了看纸，把草稿纸叠好，塞进自己口袋，拍了拍沈星河的肩膀。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "two people + eye-level side",
+              "beats": [
+                28,
+                29
+              ]
+            },
+            {
+              "focus": "locked on older man back",
+              "shot": "全景固定镜头，年长男人没说话，转身慢慢走了，背影消失在走廊尽头。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "down the hallway",
+              "camera": "Static Shot",
+              "seconds": 4,
+              "characters": [
+                "C07"
+              ],
+              "frame": "全景：周烈没说话，转身慢慢走了，背影消失在走廊尽头。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level behind",
+              "beats": [
+                30,
+                30
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Close-up, static shot. The older man takes the draft paper, holds it up to the light to look at the numbers; his hand pauses, his expression changes.\n[Shot 2] At 00:05.000, the camera cuts to medium shot, static shot. He looks up at the young man's face, then back down at the paper; he folds it neatly, tucks it into his own pocket, and pats the young man's shoulder.\n[Shot 3] At 00:10.000, the camera cuts to wide shot, static shot. He says nothing, turns and walks away slowly, his figure disappearing at the end of the hallway.\n\noverall_soundscape: Paper rustling as he folds it, slow footsteps fading, quiet breathing.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "paper rustling, quiet breathing",
+          "id": "E03-08"
+        },
+        {
+          "blocking": "The hallway is empty again; the young man slides down the wall to sit on the floor; footsteps sound again at the end of the hallway, then stop, as if someone is standing there watching him.",
+          "cuts": [
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景固定镜头，走廊里只剩年轻男人一个人，他靠着墙慢慢滑坐到地上，抬头看着天花板，眼睛里满是血丝。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "ceiling",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：走廊里只剩沈星河一个人，他靠着墙慢慢滑坐到地上，抬头看着天花板，眼睛里满是血丝。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                31,
+                32
+              ]
+            },
+            {
+              "focus": "locked on shadow at end",
+              "shot": "全景固定镜头，走廊尽头传来脚步声，又停住了。像是有人站在那里看他。年轻男人抬起头，看向走廊尽头的阴影。",
+              "lens": "35mm wide angle, deep depth of field",
+              "composition": "symmetrical composition",
+              "eyeline": "end of hallway",
+              "camera": "Static Shot",
+              "seconds": 5,
+              "characters": [
+                "C01"
+              ],
+              "frame": "全景：走廊尽头传来脚步声，又停住了。像是有人站在那里看他。沈星河抬起头，看向走廊尽头的阴影。",
+              "size": "wide",
+              "stability": "stable",
+              "cameraPosition": "hallway + eye-level",
+              "beats": [
+                33,
+                34
+              ]
+            },
+            {
+              "focus": "locked on young man upper body",
+              "shot": "中景固定镜头，他扶着墙站起来，拍了拍裤子上的灰。",
+              "lens": "50mm standard, medium shallow depth of field",
+              "composition": "rule of thirds",
+              "eyeline": "ahead",
+              "camera": "Static Shot",
+              "seconds": 4,
+              "characters": [
+                "C01"
+              ],
+              "frame": "中景：他扶着墙站起来，拍了拍裤子上的灰。",
+              "size": "medium",
+              "stability": "stable",
+              "cameraPosition": "young man + eye-level side",
+              "beats": [
+                35,
+                35
+              ]
+            }
+          ],
+          "h3Prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 2) aligns with the 5.00-second mark of the target video; Picture 3 (from Shot 3) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description:\n[Shot 1] Medium shot, static shot. The hallway is empty again; the young man slides down the wall to sit on the floor, looks up at the ceiling, eyes bloodshot.\n[Shot 2] At 00:05.000, the camera cuts to wide shot, static shot. Footsteps sound again at the end of the hallway, then stop, as if someone is standing there watching him. He looks up, toward the shadows at the end of the hallway.\n[Shot 3] At 00:10.000, the camera cuts to medium shot, static shot. He pushes himself up against the wall and stands, brushing dust off his pants.\n\noverall_soundscape: Fabric sliding on wall, footsteps echoing then stopping, distant building hum.\n\nnon_diegetic_music: N/A",
+          "sceneIndex": 1,
+          "soundscape": "wall sliding, footsteps echoing",
+          "id": "E03-09"
+        }
+      ]
+    }
+  ],
+  "source": "星火归途"
+}

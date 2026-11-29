@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+*.bak
+*.badcast-bak
+*.subtitle-bak
+.env
+config.local.js
+*.tmp
+gh_token*
+dump_cookies.py
+gh_api.cjs

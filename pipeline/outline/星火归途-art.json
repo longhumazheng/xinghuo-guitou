@@ -1,0 +1,614 @@
+{
+  "source": "星火归途",
+  "dynasty": "近未来",
+  "scenes": [
+    {
+      "id": "S01",
+      "name": "天工站舱内",
+      "primary": true,
+      "summary": "空间站内部，狭小紧凑，科技感冷色调。这里是乘组的家，也是风暴来袭时的孤岛。",
+      "anchors": [
+        {
+          "name": "弧形舱壁",
+          "desc": "白色弧形内壁，带嵌入式显示屏"
+        },
+        {
+          "name": "监控屏幕墙",
+          "desc": "一排蓝色背光显示屏，显示轨道数据"
+        },
+        {
+          "name": "固定座椅",
+          "desc": "带安全带的固定座椅，蓝白配色"
+        },
+        {
+          "name": "舱内扶手",
+          "desc": "头顶银色金属扶手"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "正常运行",
+          "prompt": "Cool white LED lighting, clean white and blue interior, screen glow, sterile sci-fi atmosphere"
+        },
+        {
+          "state": "警报状态",
+          "prompt": "Red emergency lights flashing, dim ambient, screen warnings, tense atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Interior of a space station module, curved white walls, row of monitor screens with blue displays, fixed seats with safety harnesses, overhead handrails, cool white LED lighting, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty space station interior, wide establishing shot, curved walls and monitor bank, clean blue and white color palette, photorealistic, 8K detail, no people",
+        "tags": [
+          "space station",
+          "interior",
+          "sci-fi",
+          "white blue",
+          "LED lighting"
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "name": "北京飞控中心主大厅",
+      "primary": true,
+      "summary": "巨大的指挥大厅，环形工位，前方大屏幕。这里是地面的大脑，所有决策从这里发出。",
+      "anchors": [
+        {
+          "name": "弧形大屏幕墙",
+          "desc": "前方整面弧形显示屏，显示轨道曲线"
+        },
+        {
+          "name": "环形工位区",
+          "desc": "一圈工位，每个工位多台显示器"
+        },
+        {
+          "name": "中央指挥台",
+          "desc": "大厅中央抬高的指挥位"
+        },
+        {
+          "name": "蓝色指示灯",
+          "desc": "工位上蓝色状态指示灯"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "白天值班",
+          "prompt": "Bright overhead lighting, cool blue and white, clean government facility atmosphere"
+        },
+        {
+          "state": "深夜值班",
+          "prompt": "Dim ambient, only console screens glowing, dark room with blue screen light, tense quiet atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Interior of a space mission control center, curved giant screen wall at front, circular workstations with multiple monitors, central command desk, cool blue indicator lights, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty mission control center, wide establishing shot, curved screen wall and circular workstations, cool blue and white palette, photorealistic, 8K detail, no people",
+        "tags": [
+          "mission control",
+          "interior",
+          "command center",
+          "blue",
+          "screen glow"
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "name": "月面试验场",
+      "primary": false,
+      "summary": "模拟月面的试验场，灰色沙土，远处模拟地平线。这里是地面测试的最后一关。",
+      "anchors": [
+        {
+          "name": "灰色沙土场地",
+          "desc": "布满灰色细沙的地面"
+        },
+        {
+          "name": "试验设备架",
+          "desc": "金属结构试验设备架"
+        },
+        {
+          "name": "远处模拟山包",
+          "desc": "远处低矮的模拟山丘"
+        },
+        {
+          "name": "黄色警示杆",
+          "desc": "场地边缘黄色警示杆"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "白天试验",
+          "prompt": "Harsh overhead sunlight, gray dusty ground, barren landscape, industrial test site atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Simulated lunar surface test site, gray dusty ground, industrial test equipment racks, distant simulated hills, yellow warning markers, harsh sunlight, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty lunar test site, wide establishing shot, gray dusty ground and equipment racks, barren landscape, photorealistic, 8K detail, no people",
+        "tags": [
+          "test site",
+          "outdoor",
+          "lunar surface",
+          "gray",
+          "industrial"
+        ]
+      }
+    },
+    {
+      "id": "S04",
+      "name": "沈家老屋书房",
+      "primary": false,
+      "summary": "老式书房，满墙书架，旧书桌，暖黄灯光。这里是爷爷一辈子的战场，也是手稿的诞生地。",
+      "anchors": [
+        {
+          "name": "满墙旧书架",
+          "desc": "实木书架，塞满旧书"
+        },
+        {
+          "name": "实木旧书桌",
+          "desc": "深色实木书桌，磨损痕迹"
+        },
+        {
+          "name": "绿罩台灯",
+          "desc": "绿色玻璃罩台灯"
+        },
+        {
+          "name": "墙上老照片",
+          "desc": "墙上黑白老照片"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "夜晚读书",
+          "prompt": "Warm yellow desk lamp lighting, old wooden bookshelves, cozy nostalgic atmosphere, warm tones"
+        }
+      ],
+      "image": {
+        "prompt": "Old Chinese study room, floor-to-ceiling wooden bookshelves filled with old books, solid wood desk, green-shaded desk lamp, old photographs on wall, warm yellow lighting, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty old study room, wide establishing shot, wooden bookshelves and desk, warm yellow lamp light, nostalgic atmosphere, photorealistic, 8K detail, no people",
+        "tags": [
+          "study room",
+          "interior",
+          "nostalgic",
+          "warm yellow",
+          "bookshelves"
+        ]
+      }
+    },
+    {
+      "id": "S05",
+      "name": "瀚海航天总部",
+      "primary": false,
+      "summary": "现代写字楼顶层，落地窗，冷色调商务感。这里是对手的地盘，商业逻辑的中心。",
+      "anchors": [
+        {
+          "name": "整面落地窗",
+          "desc": "整面墙落地窗，城市天际线"
+        },
+        {
+          "name": "大班台",
+          "desc": "深色大班台，简洁现代"
+        },
+        {
+          "name": "现代艺术雕塑",
+          "desc": "角落抽象金属雕塑"
+        },
+        {
+          "name": "城市天际线",
+          "desc": "窗外CBD摩天楼群"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "白天办公",
+          "prompt": "Bright natural light from floor-to-ceiling windows, modern corporate office, cool minimalist design"
+        }
+      ],
+      "image": {
+        "prompt": "Modern corporate headquarters top floor office, floor-to-ceiling windows with city skyline, large executive desk, modern art sculpture, minimalist design, bright natural light, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty corporate office, wide establishing shot, floor-to-ceiling windows and executive desk, modern minimalist design, photorealistic, 8K detail, no people",
+        "tags": [
+          "corporate office",
+          "interior",
+          "modern",
+          "floor-to-ceiling windows",
+          "minimalist"
+        ]
+      }
+    },
+    {
+      "id": "S06",
+      "name": "文昌发射场",
+      "primary": false,
+      "summary": "发射塔架，露天，海风，巨大结构。这里是梦想升空的地方。",
+      "anchors": [
+        {
+          "name": "白色发射塔架",
+          "desc": "巨大白色钢结构塔架"
+        },
+        {
+          "name": "固定勤务臂",
+          "desc": "塔架上伸出的勤务臂"
+        },
+        {
+          "name": "远处海平面",
+          "desc": "远处蓝色海平面"
+        },
+        {
+          "name": "黄色安全围栏",
+          "desc": "场地边缘黄色围栏"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "发射前",
+          "prompt": "Daytime clear sky, massive white launch tower, ocean in distance, industrial launch site atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Space launch site, massive white launch tower with service arms, ocean in distance, yellow safety fencing, clear blue sky, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty launch site, wide establishing shot, massive white launch tower and ocean view, clear blue sky, photorealistic, 8K detail, no people",
+        "tags": [
+          "launch site",
+          "outdoor",
+          "rocket",
+          "white tower",
+          "ocean"
+        ]
+      }
+    },
+    {
+      "id": "S07",
+      "name": "医院病房",
+      "primary": false,
+      "summary": "普通单人病房，白色床单，窗外绿树。这里是养伤的地方，也是安静反思的地方。",
+      "anchors": [
+        {
+          "name": "白色病床",
+          "desc": "标准医院病床，白色床单"
+        },
+        {
+          "name": "床头柜",
+          "desc": "白色床头柜"
+        },
+        {
+          "name": "输液架",
+          "desc": "金属输液架"
+        },
+        {
+          "name": "窗外绿树",
+          "desc": "窗外绿色树冠"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "白天",
+          "prompt": "Soft natural light from window, clean white hospital room, quiet sterile atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Hospital single room, white hospital bed, bedside table, IV stand, green trees visible through window, soft natural light, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty hospital room, wide establishing shot, white bed and window view, soft natural light, photorealistic, 8K detail, no people",
+        "tags": [
+          "hospital",
+          "interior",
+          "white",
+          "clean",
+          "window light"
+        ]
+      }
+    },
+    {
+      "id": "S08",
+      "name": "飞控中心走廊",
+      "primary": true,
+      "summary": "长走廊，两侧玻璃墙，蓝色应急灯。这里是压力蔓延的通道，也是沈星河被孤立的地方。",
+      "anchors": [
+        {
+          "name": "长直走廊",
+          "desc": "笔直长走廊，地砖反光"
+        },
+        {
+          "name": "玻璃隔断墙",
+          "desc": "两侧玻璃隔断墙"
+        },
+        {
+          "name": "蓝色应急灯",
+          "desc": "天花板蓝色应急出口灯"
+        },
+        {
+          "name": "地砖反光",
+          "desc": "光亮地砖，反射灯光"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "白天",
+          "prompt": "Bright fluorescent lighting, long corridor with glass walls, blue emergency exit signs, clean institutional atmosphere"
+        },
+        {
+          "state": "深夜",
+          "prompt": "Dim blue emergency lighting, dark corridor, only exit signs glowing, tense quiet atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Long straight corridor in a mission control building, glass partition walls on both sides, blue emergency exit signs, reflective tile floor, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty corridor, wide establishing shot, glass walls and blue exit signs, reflective floor, photorealistic, 8K detail, no people",
+        "tags": [
+          "corridor",
+          "interior",
+          "glass walls",
+          "blue exit signs",
+          "reflective floor"
+        ]
+      }
+    },
+    {
+      "id": "S09",
+      "name": "超算机房",
+      "primary": true,
+      "summary": "服务器机房，一排机柜，绿色指示灯，空调声。这里是深夜重算数据的地方，也是真相浮现的地方。",
+      "anchors": [
+        {
+          "name": "一排服务器机柜",
+          "desc": "黑色服务器机柜，整齐排列"
+        },
+        {
+          "name": "绿色指示灯",
+          "desc": "机柜上绿色状态指示灯"
+        },
+        {
+          "name": "冷通道地板",
+          "desc": "架空地板，冷通道"
+        },
+        {
+          "name": "显示器终端",
+          "desc": "角落一台显示器终端"
+        }
+      ],
+      "lighting": [
+        {
+          "state": "深夜运算",
+          "prompt": "Dim ambient, only green server lights and monitor glow, dark server room, cold blue-green atmosphere"
+        }
+      ],
+      "image": {
+        "prompt": "Supercomputer server room, rows of server racks with green indicator lights, cold aisle flooring, terminal monitor, dim ambient lighting, photorealistic, 8K detail",
+        "negativePrompt": "people, person, figure, human, hands, face, crowd",
+        "sheet": "Environment reference sheet, empty server room, wide establishing shot, rows of server racks with green lights, dark ambient, photorealistic, 8K detail, no people",
+        "tags": [
+          "server room",
+          "interior",
+          "dark",
+          "green lights",
+          "tech"
+        ]
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "P01",
+      "name": "沈砚秋的工作手稿",
+      "scale": "手持级",
+      "summary": "戏剧功能：爷爷一辈子的心血，沈星河翻盘的关键证据。跨集出现，从口袋掏出来的那一刻就是高潮。",
+      "anchors": [
+        {
+          "name": "手写公式",
+          "desc": "蓝色钢笔手写公式，字迹工整"
+        },
+        {
+          "name": "草稿纸边缘",
+          "desc": "纸张边缘磨毛发黄"
+        },
+        {
+          "name": "折痕",
+          "desc": "反复折叠的折痕"
+        }
+      ],
+      "states": [
+        {
+          "state": "完整一叠",
+          "prompt": "Stack of handwritten engineering notes, blue ink on yellowed paper, edges worn, fold creases visible, about 20 pages, palm-sized"
+        }
+      ],
+      "relatedScenes": [
+        "S04",
+        "S02"
+      ],
+      "carriedBy": "沈星河",
+      "image": {
+        "prompt": "Handwritten engineering manuscript stack, blue ink formulas on yellowed paper, worn edges, fold creases, palm-sized, handheld scale, on pure white background, no hands",
+        "negativePrompt": "people, person, figure, human, hands, fingers, face, crowd",
+        "sheet": "Prop reference sheet, handwritten manuscript stack, palm-sized scale, handheld scale, pure white background, centered composition, photorealistic, 8K detail, no hands, no people",
+        "tags": [
+          "manuscript",
+          "handwritten",
+          "paper",
+          "vintage",
+          "palm-sized"
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "name": "月壤打印补片",
+      "scale": "桌面级",
+      "summary": "戏剧功能：月面试验的样本，承载技术验证的物证。",
+      "anchors": [
+        {
+          "name": "灰色粗糙表面",
+          "desc": "灰色粗糙表面，模拟月壤纹理"
+        },
+        {
+          "name": "打印层纹",
+          "desc": "3D打印层纹可见"
+        },
+        {
+          "name": "不规则形状",
+          "desc": "不规则片状形状"
+        }
+      ],
+      "states": [
+        {
+          "state": "完整",
+          "prompt": "3D printed lunar regolith simulant patch, gray rough surface, visible print layers, irregular shape, palm-sized"
+        }
+      ],
+      "relatedScenes": [
+        "S03"
+      ],
+      "carriedBy": "沈星河",
+      "image": {
+        "prompt": "3D printed lunar soil simulant patch, gray rough surface, visible layer lines, irregular shape, palm-sized, tabletop scale, on pure white background, no hands",
+        "negativePrompt": "people, person, figure, human, hands, fingers, face, crowd",
+        "sheet": "Prop reference sheet, 3D printed lunar soil patch, palm-sized scale, tabletop scale, pure white background, centered composition, photorealistic, 8K detail, no hands, no people",
+        "tags": [
+          "3D print",
+          "lunar soil",
+          "gray",
+          "sample",
+          "palm-sized"
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "name": "断供终止函",
+      "scale": "手持级",
+      "summary": "戏剧功能：对手切断供应的正式文书，冲突升级的物证。",
+      "anchors": [
+        {
+          "name": "红头文件",
+          "desc": "红头正式文件格式"
+        },
+        {
+          "name": "红色公章",
+          "desc": "末尾红色圆形公章"
+        },
+        {
+          "name": "打印正文",
+          "desc": "黑色打印正文"
+        }
+      ],
+      "states": [
+        {
+          "state": "刚收到",
+          "prompt": "Official termination letter, red header, red official seal, printed text on white paper, formal document, A4 size"
+        }
+      ],
+      "relatedScenes": [
+        "S05"
+      ],
+      "carriedBy": "韩铎",
+      "image": {
+        "prompt": "Official business termination letter, red header, red official stamp, printed text, A4 paper size, handheld scale, on pure white background, no hands",
+        "negativePrompt": "people, person, figure, human, hands, fingers, face, crowd",
+        "sheet": "Prop reference sheet, official letter document, A4 size scale, handheld scale, pure white background, centered composition, photorealistic, 8K detail, no hands, no people",
+        "tags": [
+          "document",
+          "official letter",
+          "red header",
+          "paper",
+          "A4 size"
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "name": "点火指令卡",
+      "scale": "手持级",
+      "summary": "戏剧功能：最终决策的凭证，手动点火时的关键道具。",
+      "anchors": [
+        {
+          "name": "红色底色",
+          "desc": "红色塑料覆膜底色"
+        },
+        {
+          "name": "黑色大字",
+          "desc": "黑色大号字体指令"
+        },
+        {
+          "name": "塑料覆膜",
+          "desc": "表面塑料覆膜"
+        }
+      ],
+      "states": [
+        {
+          "state": "手持备用",
+          "prompt": "Laminated ignition command card, red background with black bold text, plastic coating, about 8x12cm"
+        }
+      ],
+      "relatedScenes": [
+        "S02",
+        "S01"
+      ],
+      "carriedBy": "陆怀远",
+      "image": {
+        "prompt": "Laminated ignition command card, red background, black bold text, plastic laminate, palm-sized, handheld scale, on pure white background, no hands",
+        "negativePrompt": "people, person, figure, human, hands, fingers, face, crowd",
+        "sheet": "Prop reference sheet, laminated command card, palm-sized scale, handheld scale, pure white background, centered composition, photorealistic, 8K detail, no hands, no people",
+        "tags": [
+          "command card",
+          "laminated",
+          "red",
+          "plastic",
+          "palm-sized"
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "name": "舱内携带的五星红旗",
+      "scale": "手持级",
+      "summary": "戏剧功能：乘组带上太空的国旗，最后升起的象征，情感最高点。",
+      "anchors": [
+        {
+          "name": "红色布料",
+          "desc": "红色绸缎布料"
+        },
+        {
+          "name": "黄色五星",
+          "desc": "五颗黄色五角星"
+        },
+        {
+          "name": "折叠痕迹",
+          "desc": "折叠后的痕迹"
+        }
+      ],
+      "states": [
+        {
+          "state": "折叠状态",
+          "prompt": "Folded small Chinese national flag, red fabric with yellow stars, fold creases visible, about 15cm folded"
+        },
+        {
+          "state": "展开状态",
+          "prompt": "Unfolded Chinese national flag, red fabric, five yellow stars, about 30cm wide"
+        }
+      ],
+      "relatedScenes": [
+        "S01"
+      ],
+      "carriedBy": "苏晴",
+      "image": {
+        "prompt": "Small folded Chinese national flag, red fabric with yellow five stars, fold creases, palm-sized, handheld scale, on pure white background, no hands",
+        "negativePrompt": "people, person, figure, human, hands, fingers, face, crowd",
+        "sheet": "Prop reference sheet, folded Chinese national flag, palm-sized scale, handheld scale, pure white background, centered composition, photorealistic, 8K detail, no hands, no people",
+        "tags": [
+          "flag",
+          "Chinese flag",
+          "red",
+          "fabric",
+          "palm-sized"
+        ]
+      }
+    }
+  ]
+}
